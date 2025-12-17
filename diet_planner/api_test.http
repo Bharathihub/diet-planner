@@ -1,0 +1,52 @@
+### Register a user
+POST http://127.0.0.1:5000/register
+Content-Type: application/json
+
+{
+  "name": "Bharathi",
+  "age": 25,
+  "weight": 70,
+  "height": 170,
+  "activity_level": "moderate",
+  "health_conditions": "diabetes"
+}
+
+### Add a water reminder
+POST http://127.0.0.1:5000/reminder
+Content-Type: application/json
+
+{
+  "user_id": 1,
+  "type": "water",
+  "message": "Drink a glass of water",
+  "time": "09:00 AM"
+}
+
+### Add a food reminder
+POST http://127.0.0.1:5000/reminder
+Content-Type: application/json
+
+{
+  "user_id": 1,
+  "type": "food",
+  "message": "Time to eat your planned meal",
+  "time": "01:00 PM"
+}
+
+### Add a doctor reminder (monthly)
+POST http://127.0.0.1:5000/reminder
+Content-Type: application/json
+
+{
+  "user_id": 1,
+  "type": "doctor",
+  "last_checkup": "2025-12-13",
+  "frequency": "monthly",
+  "message": "Doctor appointment"
+}
+
+### Get reminders
+GET http://127.0.0.1:5000/reminders/1
+
+### Get diet plan with budget
+GET http://

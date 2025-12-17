@@ -1,0 +1,270 @@
+/* MODERN CLEAN COLOR SCHEME - COMPLETE REDESIGN */
+
+/* Clean Background */
+body {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #f1f5f9 100%) !important;
+    color: #1e293b !important;
+}
+
+/* Card Backgrounds - Clean and Modern */
+.food-option-card,
+.meal-card,
+.reminder-type-card,
+.feature-card,
+.auth-card,
+.login-card,
+.register-card {
+    background: rgba(255, 255, 255, 0.9) !important;
+    border: 1px solid rgba(226, 232, 240, 0.8) !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06) !important;
+    backdrop-filter: blur(8px) !important;
+}
+
+.food-option-card:hover,
+.meal-card:hover,
+.reminder-type-card:hover,
+.feature-card:hover {
+    background: rgba(255, 255, 255, 0.95) !important;
+    border-color: rgba(59, 130, 246, 0.3) !important;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* Primary Buttons - Modern Blue */
+.btn-primary,
+.primary-btn,
+.hero-btn.primary-btn,
+.generate-plan-btn,
+.continue-plan-btn,
+.complete-setup-btn {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;
+    color: white !important;
+    border: none !important;
+    box-shadow: 0 4px 14px 0 rgba(59, 130, 246, 0.39) !important;
+}
+
+.btn-primary:hover,
+.primary-btn:hover,
+.generate-plan-btn:hover,
+.continue-plan-btn:hover,
+.complete-setup-btn:hover {
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
+    box-shadow: 0 6px 20px 0 rgba(59, 130, 246, 0.5) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* Secondary Buttons - Clean Gray */
+.btn-outline,
+.secondary-btn,
+.hero-btn.secondary-btn,
+.back-nav-btn,
+.next-nav-btn,
+.regenerate-btn {
+    background: rgba(255, 255, 255, 0.9) !important;
+    border: 2px solid #e2e8f0 !important;
+    color: #475569 !important;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1) !important;
+}
+
+.btn-outline:hover,
+.secondary-btn:hover,
+.back-nav-btn:hover,
+.next-nav-btn:hover,
+.regenerate-btn:hover {
+    background: rgba(255, 255, 255, 1) !important;
+    border-color: #3b82f6 !important;
+    color: #3b82f6 !important;
+    box-shadow: 0 4px 12px 0 rgba(59, 130, 246, 0.15) !important;
+}
+
+/* Success Buttons - Modern Green */
+.setup-reminders-btn,
+.enable-btn {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+    color: white !important;
+    border: none !important;
+    box-shadow: 0 4px 14px 0 rgba(16, 185, 129, 0.39) !important;
+}
+
+.setup-reminders-btn:hover,
+.enable-btn:hover {
+    background: linear-gradient(135deg, #059669 0%, #047857 100%) !important;
+    box-shadow: 0 6px 20px 0 rgba(16, 185, 129, 0.5) !important;
+}
+
+/* Input Fields - Clean and Modern */
+.modern-input,
+.form-input {
+    background: rgba(255, 255, 255, 0.9) !important;
+    border: 2px solid #e2e8f0 !important;
+    color: #1e293b !important;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1) !important;
+}
+
+.modern-input:focus,
+.form-input:focus {
+    background: rgba(255, 255, 255, 1) !important;
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+/* Navigation - Clean Day Buttons */
+.day-nav-btn {
+    background: rgba(255, 255, 255, 0.9) !important;
+    border: 2px solid #e2e8f0 !important;
+    color: #475569 !important;
+}
+
+.day-nav-btn.active {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;
+    border-color: #3b82f6 !important;
+    color: white !important;
+    box-shadow: 0 4px 14px 0 rgba(59, 130, 246, 0.39) !important;
+}
+
+/* Health Badges - Colorful but Subtle */
+.health-badge {
+    background: rgba(255, 255, 255, 0.9) !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.06) !important;
+}
+
+.badge-value {
+    color: #3b82f6 !important;
+    font-weight: 700 !important;
+}
+
+/* Meal Category Colors */
+.meal-category.breakfast {
+    background: linear-gradient(135deg, rgba(251, 191, 36, 0.1) 0%, rgba(245, 158, 11, 0.05) 100%) !important;
+    border: 1px solid rgba(251, 191, 36, 0.2) !important;
+}
+
+.meal-category.lunch {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(5, 150, 105, 0.05) 100%) !important;
+    border: 1px solid rgba(16, 185, 129, 0.2) !important;
+}
+
+.meal-category.dinner {
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(124, 58, 237, 0.05) 100%) !important;
+    border: 1px solid rgba(139, 92, 246, 0.2) !important;
+}
+
+/* Meal Icons - Colorful */
+.meal-icon {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;
+    color: white !important;
+    border: none !important;
+    box-shadow: 0 4px 14px 0 rgba(59, 130, 246, 0.39) !important;
+}
+
+/* Chart Colors - Clean and Modern */
+.donut-chart {
+    background: conic-gradient(
+        from 0deg,
+        #10b981 0deg 120deg,
+        #3b82f6 120deg 200deg,
+        #f59e0b 200deg 250deg,
+        #8b5cf6 250deg 360deg
+    ) !important;
+}
+
+.chart-center {
+    background: rgba(255, 255, 255, 0.95) !important;
+    border: 3px solid #f1f5f9 !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+}
+
+.total-calories {
+    color: #1e293b !important;
+    font-weight: 800 !important;
+}
+
+/* Legend Colors */
+.protein-color { background: #10b981 !important; }
+.carbs-color { background: #3b82f6 !important; }
+.fat-color { background: #f59e0b !important; }
+.other-color { background: #8b5cf6 !important; }
+
+/* Notification Colors */
+.modern-notification.success {
+    background: rgba(16, 185, 129, 0.1) !important;
+    border-color: rgba(16, 185, 129, 0.3) !important;
+    color: #065f46 !important;
+}
+
+.modern-notification.error {
+    background: rgba(239, 68, 68, 0.1) !important;
+    border-color: rgba(239, 68, 68, 0.3) !important;
+    color: #7f1d1d !important;
+}
+
+.modern-notification.reminder {
+    background: rgba(59, 130, 246, 0.1) !important;
+    border-color: rgba(59, 130, 246, 0.3) !important;
+    color: #1e3a8a !important;
+}
+
+/* Text Colors */
+h1, h2, h3, h4, h5, h6 {
+    color: #1e293b !important;
+}
+
+.hero-content {
+    color: #1e293b !important;
+}
+
+.hero-badge span {
+    color: #3b82f6 !important;
+    font-weight: 600 !important;
+}
+
+/* Selection States */
+.food-option-card.selected {
+    background: rgba(59, 130, 246, 0.1) !important;
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+.selection-check {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+}
+
+/* Meal Stats */
+.meal-stats span {
+    background: rgba(59, 130, 246, 0.1) !important;
+    color: #1e40af !important;
+    border: 1px solid rgba(59, 130, 246, 0.2) !important;
+}
+
+.extra-item {
+    background: rgba(16, 185, 129, 0.1) !important;
+    color: #065f46 !important;
+    border: 1px solid rgba(16, 185, 129, 0.2) !important;
+}
+
+/* Time Badges */
+.time-badge {
+    background: rgba(139, 92, 246, 0.1) !important;
+    color: #6b21a8 !important;
+    border: 1px solid rgba(139, 92, 246, 0.2) !important;
+}
+
+/* Counter Badge */
+.counter-badge {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+    color: white !important;
+}
+
+/* Clean Borders */
+.breakfast-card {
+    border-left: 4px solid #f59e0b !important;
+}
+
+.lunch-card {
+    border-left: 4px solid #10b981 !important;
+}
+
+.dinner-card {
+    border-left: 4px solid #8b5cf6 !important;
+}

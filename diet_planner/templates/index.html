@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Powered Personalised Diet Planner</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f9f9f9; }
+    header { background: #4285F4; color: white; padding: 40px; text-align: center; }
+    h1 { margin: 0; font-size: 36px; }
+    .tagline { font-size: 20px; margin-top: 10px; }
+    .section, .form-section { padding: 40px; text-align: center; }
+    .card { background: white; padding: 20px; margin: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); display: inline-block; width: 250px; vertical-align: top; }
+    button { background: #4285F4; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #3367D6; }
+    input, select { padding: 8px; margin: 5px; width: 220px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AI Powered Personalised Diet Planner</h1>
+    <p class="tagline">For longer and better health</p>
+  </header>
+
+  <!-- Intro Section -->
+  <div class="section" id="intro">
+    <p>Welcome to your personal nutrition assistant. Our AI-powered diet planner helps you build customized meal plans based on your age, weight, height, health conditions, and budget.</p>
+    <button onclick="showSection('register')">Continue to Registration</button>
+  </div>
+
+  <!-- Registration Section -->
+  <div class="form-section hidden" id="register">
+    <h2>Register</h2>
+    <input id="regName" placeholder="Name"><br>
+    <input id="regAge" type="number" placeholder="Age"><br>
+    <input id="regWeight" type="number" placeholder="Weight (kg)"><br>
+    <input id="regHeight" type="number" placeholder="Height (cm)"><br>
+    <input id="regEmail" type="email" placeholder="Email"><br>
+    <input id="regPhone" type="text" placeholder="Phone"><br>
+
+
+    <label for="regConditions">Health Condition:</label><br>
+    <select id="regConditions">
+      <option value="normal">Normal</option>
+      <option value="diabetes">Diabetes</option>
+      <option value="hypertension">Hypertension</option>
+      <option value="obesity">Obesity</option>
+      <option value="heart disease">Heart Disease</option>
+      <option value="thyroid">Thyroid</option>
+      <option value="cholesterol">High Cholesterol</option>
+    </select><br><br>
+
+    <input id="regPassword" type="password" placeholder="Password"><br>
+    <button onclick="register()">Register</button>
+    <p><button onclick="showSection('login')">Already registered? Login</button></p>
+  </div>
+
+  <!-- Login Section -->
+  <div class="form-section hidden" id="login">
+    <h2>Login</h2>
+    <input id="loginName" placeholder="Name"><br>
+    <input id="loginPassword" type="password" placeholder="Password"><br>
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- Dashboard -->
+  <div class="section hidden" id="dashboard">
+    <h2>Welcome to your dashboard</h2>
+    <div class="card">
+      <h3>Customized Meal Plans</h3>
+      <p>Personalized diet plans based on your age, BMI, and health condition.</p>
+      <button onclick="generatePlan()">Generate Plan</button>
+    </div>
+
+    <div class="card">
+      <h3>Analyze Food Calories</h3>
+      <p>Upload food details and get instant calorie insights.</p>
+      <button onclick="analyzeFood()">Upload Food</button>
+    </div>
+
+    <div class="card">
+      <h3>Healthy Recipes</h3>
+      <p>Get recipes aligned with your health goals.</p>
+      <button onclick="getRecipes()">Get Recipes</button>
+    </div>
+
+    <div class="card">
+      <h3>Smart Reminders</h3>
+      <p>Stay on track with water, food, and doctor visit reminders.</p>
+      <button onclick="setReminder()">Set Reminder</button>
+    </div>
+  </div>
+
+  <script>
+    let userId = null;
+
+    function showSection(id) {
+      ["intro", "register", "login", "dashboard"].forEach(s => {
+        document.getElementById(s).classList.add("hidden");
+      });
+      document.getElementById(id).classList.remove("hidden");
+    }
+
+    async function register() {
+      try {
+        const res = await fetch("/register", {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({
+            name: document.getElementById("regName").value,
+            age: document.getElementById("regAge").value,
+            weight: document.getElementById("regWeight").value,
+            height: document.getElementById("regHeight").value,
+            activity_level: "",
+            health_conditions: document.getElementById("regConditions").value,
+            password: document.getElementById("regPassword").value
+          })
+        });
+
+        let data;
+        try {
+          data = await res.json();
+        } catch {
+          data = { message: await res.text() };
+        }
+
+        alert(data.message);
+        showSection("login"); // ✅ switch to login page
+      } catch (err) {
+        console.error("Registration error:", err);
+        alert("Something went wrong during registration.");
+      }
+    }
+
+    async function login() {
+      const res = await fetch("/login", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({
+          name: document.getElementById("loginName").value,
+          password: document.getElementById("loginPassword").value
+        })
+      });
+      const data = await res.json();
+      if (data.user_id) {
+        userId = data.user_id;
+        alert("Login successful!");
+        showSection("dashboard"); // ✅ switch to dashboard
+      } else {
+        alert("Login failed!");
+      }
+    }
+
+    async function generatePlan() {
+      const budget = 300;
+      const res = await fetch(`/ai_dietplan/${userId}`, {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({ budget: budget })
+      });
+      const data = await res.json();
+      alert("Recommended foods:\n" + data.recommended_foods.map(f =>
+        `${f.food} (${f.meal}) ₹${f.price} | Rating: ${f.rating}`
+      ).join("\n"));
+    }
+
+    function analyzeFood() {
+      alert("Future feature: food upload");
+    }
+
+    function getRecipes() {
+      alert("Future feature: recipe generation");
+    }
+
+    async function setReminder() {
+      const res = await fetch("/reminder", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          user_id: userId,
+          type: "water",
+          message: "Drink water!",
+          time: "2025-12-14 18:00"
+        })
+      });
+      const data = await res.json();
+      alert(data.message);
+    }
+
+    // ✅ Service Worker registration for push notifications
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/static/sw.js").then(function(reg) {
+        console.log("Service Worker registered:", reg);
+      }).catch(function(err) {
+        console.error("Service Worker registration failed:", err);
+      });
+    }
+  </script>
+</body>
+</html>
