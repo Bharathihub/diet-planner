@@ -1,0 +1,568 @@
+user_id,age,bmi,condition,budget,food,calories,protein,carbs,fat,safe_for,meal,price,rating
+1,35,22,normal,250,Oats,150,5.0,27,3.0,"diabetes,heart,normal",morning,30,3
+2,40,24,normal,300,Oats,150,5.0,27,3.0,"diabetes,heart,normal",morning,30,4
+3,45,26,normal,350,Oats,150,5.0,27,3.0,"diabetes,heart,normal",morning,30,5
+4,35,22,normal,250,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,3
+5,40,24,normal,300,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,4
+6,45,26,normal,350,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,5
+7,35,22,normal,250,Almonds (10 pieces),70,3.0,3,6.0,"diabetes,heart,normal",morning,50,3
+8,40,24,normal,300,Almonds (10 pieces),70,3.0,3,6.0,"diabetes,heart,normal",morning,50,4
+9,45,26,normal,350,Almonds (10 pieces),70,3.0,3,6.0,"diabetes,heart,normal",morning,50,5
+10,35,22,normal,250,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,3
+11,40,24,normal,300,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,4
+12,45,26,normal,350,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,5
+13,35,22,normal,250,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,3
+14,40,24,normal,300,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,4
+15,45,26,normal,350,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,5
+16,35,22,normal,250,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,3
+17,40,24,normal,300,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,4
+18,45,26,normal,350,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,5
+19,35,22,normal,250,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,3
+20,40,24,normal,300,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,4
+21,45,26,normal,350,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,5
+22,35,22,normal,250,Blueberries,80,1.0,21,0.5,"diabetes,heart,normal",morning,80,3
+23,40,24,normal,300,Blueberries,80,1.0,21,0.5,"diabetes,heart,normal",morning,80,4
+24,45,26,normal,350,Blueberries,80,1.0,21,0.5,"diabetes,heart,normal",morning,80,5
+25,35,22,normal,250,Egg White Omelette,70,15.0,1,0.0,"diabetes,heart,obesity,normal",morning,40,3
+26,40,24,normal,300,Egg White Omelette,70,15.0,1,0.0,"diabetes,heart,obesity,normal",morning,40,4
+27,45,26,normal,350,Egg White Omelette,70,15.0,1,0.0,"diabetes,heart,obesity,normal",morning,40,5
+28,35,22,normal,250,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,3
+29,40,24,normal,300,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,4
+30,45,26,normal,350,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,5
+31,35,22,normal,250,Banana,105,1.3,27,0.3,"hypertension,bp,normal",morning,15,3
+32,40,24,normal,300,Banana,105,1.3,27,0.3,"hypertension,bp,normal",morning,15,4
+33,45,26,normal,350,Banana,105,1.3,27,0.3,"hypertension,bp,normal",morning,15,5
+34,35,22,normal,250,Watermelon,85,1.0,21,0.2,"hypertension,bp,obesity,normal",morning,25,3
+35,40,24,normal,300,Watermelon,85,1.0,21,0.2,"hypertension,bp,obesity,normal",morning,25,4
+36,45,26,normal,350,Watermelon,85,1.0,21,0.2,"hypertension,bp,obesity,normal",morning,25,5
+37,35,22,normal,250,Mango,150,1.0,35,0.5,normal,morning,40,3
+38,40,24,normal,300,Mango,150,1.0,35,0.5,normal,morning,40,4
+39,45,26,normal,350,Mango,150,1.0,35,0.5,normal,morning,40,5
+40,35,22,normal,250,Whole Wheat Toast,120,4.0,22,2.0,"diabetes,heart,normal",morning,20,3
+41,40,24,normal,300,Whole Wheat Toast,120,4.0,22,2.0,"diabetes,heart,normal",morning,20,4
+42,45,26,normal,350,Whole Wheat Toast,120,4.0,22,2.0,"diabetes,heart,normal",morning,20,5
+43,35,22,normal,250,Idli (2 pieces),120,4.0,24,1.0,normal,morning,25,3
+44,40,24,normal,300,Idli (2 pieces),120,4.0,24,1.0,normal,morning,25,4
+45,45,26,normal,350,Idli (2 pieces),120,4.0,24,1.0,normal,morning,25,5
+46,35,22,normal,250,Dosa,150,3.0,30,3.0,normal,morning,35,3
+47,40,24,normal,300,Dosa,150,3.0,30,3.0,normal,morning,35,4
+48,45,26,normal,350,Dosa,150,3.0,30,3.0,normal,morning,35,5
+49,35,22,normal,250,Upma,180,5.0,30,6.0,normal,morning,30,3
+50,40,24,normal,300,Upma,180,5.0,30,6.0,normal,morning,30,4
+51,45,26,normal,350,Upma,180,5.0,30,6.0,normal,morning,30,5
+52,35,22,normal,250,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,3
+53,40,24,normal,300,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,4
+54,45,26,normal,350,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,5
+55,35,22,normal,250,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,3
+56,40,24,normal,300,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,4
+57,45,26,normal,350,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,5
+58,35,22,normal,250,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,3
+59,40,24,normal,300,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,4
+60,45,26,normal,350,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,5
+61,35,22,normal,250,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,3
+62,40,24,normal,300,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,4
+63,45,26,normal,350,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,5
+64,35,22,normal,250,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,3
+65,40,24,normal,300,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,4
+66,45,26,normal,350,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,5
+67,35,22,normal,250,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,3
+68,40,24,normal,300,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,4
+69,45,26,normal,350,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,5
+70,35,22,normal,250,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,3
+71,40,24,normal,300,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,4
+72,45,26,normal,350,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,5
+73,35,22,normal,250,Brown Rice,220,5.0,45,2.0,"diabetes,heart,normal",afternoon,30,3
+74,40,24,normal,300,Brown Rice,220,5.0,45,2.0,"diabetes,heart,normal",afternoon,30,4
+75,45,26,normal,350,Brown Rice,220,5.0,45,2.0,"diabetes,heart,normal",afternoon,30,5
+76,35,22,normal,250,Quinoa,180,8.0,32,3.0,"diabetes,heart,obesity,normal",afternoon,80,3
+77,40,24,normal,300,Quinoa,180,8.0,32,3.0,"diabetes,heart,obesity,normal",afternoon,80,4
+78,45,26,normal,350,Quinoa,180,8.0,32,3.0,"diabetes,heart,obesity,normal",afternoon,80,5
+79,35,22,normal,250,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,3
+80,40,24,normal,300,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,4
+81,45,26,normal,350,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,5
+82,35,22,normal,250,Chapati (Whole Wheat),120,4.0,25,2.0,"diabetes,heart,normal",afternoon,15,3
+83,40,24,normal,300,Chapati (Whole Wheat),120,4.0,25,2.0,"diabetes,heart,normal",afternoon,15,4
+84,45,26,normal,350,Chapati (Whole Wheat),120,4.0,25,2.0,"diabetes,heart,normal",afternoon,15,5
+85,35,22,normal,250,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,3
+86,40,24,normal,300,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,4
+87,45,26,normal,350,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,5
+88,35,22,normal,250,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,3
+89,40,24,normal,300,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,4
+90,45,26,normal,350,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,5
+91,35,22,normal,250,Grilled Chicken Breast,200,30.0,0,8.0,"diabetes,heart,obesity,normal",dinner,80,3
+92,40,24,normal,300,Grilled Chicken Breast,200,30.0,0,8.0,"diabetes,heart,obesity,normal",dinner,80,4
+93,45,26,normal,350,Grilled Chicken Breast,200,30.0,0,8.0,"diabetes,heart,obesity,normal",dinner,80,5
+94,35,22,normal,250,Fish (Salmon),200,22.0,0,12.0,"diabetes,hypertension,heart,bp,normal",dinner,120,3
+95,40,24,normal,300,Fish (Salmon),200,22.0,0,12.0,"diabetes,hypertension,heart,bp,normal",dinner,120,4
+96,45,26,normal,350,Fish (Salmon),200,22.0,0,12.0,"diabetes,hypertension,heart,bp,normal",dinner,120,5
+97,35,22,normal,250,Tofu Curry,150,15.0,5,8.0,"diabetes,heart,obesity,normal",dinner,60,3
+98,40,24,normal,300,Tofu Curry,150,15.0,5,8.0,"diabetes,heart,obesity,normal",dinner,60,4
+99,45,26,normal,350,Tofu Curry,150,15.0,5,8.0,"diabetes,heart,obesity,normal",dinner,60,5
+100,35,22,normal,250,Egg Curry (2 eggs),180,12.0,5,12.0,"diabetes,normal",dinner,40,3
+101,40,24,normal,300,Egg Curry (2 eggs),180,12.0,5,12.0,"diabetes,normal",dinner,40,4
+102,45,26,normal,350,Egg Curry (2 eggs),180,12.0,5,12.0,"diabetes,normal",dinner,40,5
+103,35,22,normal,250,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,3
+104,40,24,normal,300,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,4
+105,45,26,normal,350,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,5
+106,35,22,normal,250,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,3
+107,40,24,normal,300,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,4
+108,45,26,normal,350,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,5
+109,35,22,normal,250,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,3
+110,40,24,normal,300,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,4
+111,45,26,normal,350,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,5
+112,35,22,normal,250,Paneer Curry,280,18.0,10,20.0,normal,dinner,70,3
+113,40,24,normal,300,Paneer Curry,280,18.0,10,20.0,normal,dinner,70,4
+114,45,26,normal,350,Paneer Curry,280,18.0,10,20.0,normal,dinner,70,5
+115,35,22,normal,250,Prawns Curry,150,24.0,2,5.0,normal,dinner,100,3
+116,40,24,normal,300,Prawns Curry,150,24.0,2,5.0,normal,dinner,100,4
+117,45,26,normal,350,Prawns Curry,150,24.0,2,5.0,normal,dinner,100,5
+118,35,22,normal,250,Grilled Fish,180,25.0,0,8.0,"diabetes,hypertension,heart,bp,normal",dinner,90,3
+119,40,24,normal,300,Grilled Fish,180,25.0,0,8.0,"diabetes,hypertension,heart,bp,normal",dinner,90,4
+120,45,26,normal,350,Grilled Fish,180,25.0,0,8.0,"diabetes,hypertension,heart,bp,normal",dinner,90,5
+121,35,22,normal,250,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,3
+122,40,24,normal,300,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,4
+123,45,26,normal,350,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,5
+124,35,22,normal,250,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,3
+125,40,24,normal,300,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,4
+126,45,26,normal,350,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,5
+127,35,22,normal,250,Coconut Water,45,2.0,9,0.0,"hypertension,bp,obesity,normal",afternoon,25,3
+128,40,24,normal,300,Coconut Water,45,2.0,9,0.0,"hypertension,bp,obesity,normal",afternoon,25,4
+129,45,26,normal,350,Coconut Water,45,2.0,9,0.0,"hypertension,bp,obesity,normal",afternoon,25,5
+130,35,22,diabetes,250,Oats,150,5.0,27,3.0,"diabetes,heart,normal",morning,30,3
+131,40,24,diabetes,300,Oats,150,5.0,27,3.0,"diabetes,heart,normal",morning,30,4
+132,45,26,diabetes,350,Oats,150,5.0,27,3.0,"diabetes,heart,normal",morning,30,5
+133,35,22,diabetes,250,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,3
+134,40,24,diabetes,300,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,4
+135,45,26,diabetes,350,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,5
+136,35,22,diabetes,250,Almonds (10 pieces),70,3.0,3,6.0,"diabetes,heart,normal",morning,50,3
+137,40,24,diabetes,300,Almonds (10 pieces),70,3.0,3,6.0,"diabetes,heart,normal",morning,50,4
+138,45,26,diabetes,350,Almonds (10 pieces),70,3.0,3,6.0,"diabetes,heart,normal",morning,50,5
+139,35,22,diabetes,250,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,3
+140,40,24,diabetes,300,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,4
+141,45,26,diabetes,350,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,5
+142,35,22,diabetes,250,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,3
+143,40,24,diabetes,300,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,4
+144,45,26,diabetes,350,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,5
+145,35,22,diabetes,250,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,3
+146,40,24,diabetes,300,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,4
+147,45,26,diabetes,350,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,5
+148,35,22,diabetes,250,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,3
+149,40,24,diabetes,300,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,4
+150,45,26,diabetes,350,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,5
+151,35,22,diabetes,250,Blueberries,80,1.0,21,0.5,"diabetes,heart,normal",morning,80,3
+152,40,24,diabetes,300,Blueberries,80,1.0,21,0.5,"diabetes,heart,normal",morning,80,4
+153,45,26,diabetes,350,Blueberries,80,1.0,21,0.5,"diabetes,heart,normal",morning,80,5
+154,35,22,diabetes,250,Egg White Omelette,70,15.0,1,0.0,"diabetes,heart,obesity,normal",morning,40,3
+155,40,24,diabetes,300,Egg White Omelette,70,15.0,1,0.0,"diabetes,heart,obesity,normal",morning,40,4
+156,45,26,diabetes,350,Egg White Omelette,70,15.0,1,0.0,"diabetes,heart,obesity,normal",morning,40,5
+157,35,22,diabetes,250,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,3
+158,40,24,diabetes,300,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,4
+159,45,26,diabetes,350,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,5
+160,35,22,diabetes,250,Whole Wheat Toast,120,4.0,22,2.0,"diabetes,heart,normal",morning,20,3
+161,40,24,diabetes,300,Whole Wheat Toast,120,4.0,22,2.0,"diabetes,heart,normal",morning,20,4
+162,45,26,diabetes,350,Whole Wheat Toast,120,4.0,22,2.0,"diabetes,heart,normal",morning,20,5
+163,35,22,diabetes,250,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,3
+164,40,24,diabetes,300,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,4
+165,45,26,diabetes,350,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,5
+166,35,22,diabetes,250,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,3
+167,40,24,diabetes,300,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,4
+168,45,26,diabetes,350,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,5
+169,35,22,diabetes,250,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,3
+170,40,24,diabetes,300,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,4
+171,45,26,diabetes,350,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,5
+172,35,22,diabetes,250,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,3
+173,40,24,diabetes,300,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,4
+174,45,26,diabetes,350,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,5
+175,35,22,diabetes,250,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,3
+176,40,24,diabetes,300,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,4
+177,45,26,diabetes,350,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,5
+178,35,22,diabetes,250,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,3
+179,40,24,diabetes,300,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,4
+180,45,26,diabetes,350,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,5
+181,35,22,diabetes,250,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,3
+182,40,24,diabetes,300,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,4
+183,45,26,diabetes,350,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,5
+184,35,22,diabetes,250,Brown Rice,220,5.0,45,2.0,"diabetes,heart,normal",afternoon,30,3
+185,40,24,diabetes,300,Brown Rice,220,5.0,45,2.0,"diabetes,heart,normal",afternoon,30,4
+186,45,26,diabetes,350,Brown Rice,220,5.0,45,2.0,"diabetes,heart,normal",afternoon,30,5
+187,35,22,diabetes,250,Quinoa,180,8.0,32,3.0,"diabetes,heart,obesity,normal",afternoon,80,3
+188,40,24,diabetes,300,Quinoa,180,8.0,32,3.0,"diabetes,heart,obesity,normal",afternoon,80,4
+189,45,26,diabetes,350,Quinoa,180,8.0,32,3.0,"diabetes,heart,obesity,normal",afternoon,80,5
+190,35,22,diabetes,250,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,3
+191,40,24,diabetes,300,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,4
+192,45,26,diabetes,350,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,5
+193,35,22,diabetes,250,Chapati (Whole Wheat),120,4.0,25,2.0,"diabetes,heart,normal",afternoon,15,3
+194,40,24,diabetes,300,Chapati (Whole Wheat),120,4.0,25,2.0,"diabetes,heart,normal",afternoon,15,4
+195,45,26,diabetes,350,Chapati (Whole Wheat),120,4.0,25,2.0,"diabetes,heart,normal",afternoon,15,5
+196,35,22,diabetes,250,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,3
+197,40,24,diabetes,300,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,4
+198,45,26,diabetes,350,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,5
+199,35,22,diabetes,250,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,3
+200,40,24,diabetes,300,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,4
+201,45,26,diabetes,350,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,5
+202,35,22,diabetes,250,Grilled Chicken Breast,200,30.0,0,8.0,"diabetes,heart,obesity,normal",dinner,80,3
+203,40,24,diabetes,300,Grilled Chicken Breast,200,30.0,0,8.0,"diabetes,heart,obesity,normal",dinner,80,4
+204,45,26,diabetes,350,Grilled Chicken Breast,200,30.0,0,8.0,"diabetes,heart,obesity,normal",dinner,80,5
+205,35,22,diabetes,250,Fish (Salmon),200,22.0,0,12.0,"diabetes,hypertension,heart,bp,normal",dinner,120,3
+206,40,24,diabetes,300,Fish (Salmon),200,22.0,0,12.0,"diabetes,hypertension,heart,bp,normal",dinner,120,4
+207,45,26,diabetes,350,Fish (Salmon),200,22.0,0,12.0,"diabetes,hypertension,heart,bp,normal",dinner,120,5
+208,35,22,diabetes,250,Tofu Curry,150,15.0,5,8.0,"diabetes,heart,obesity,normal",dinner,60,3
+209,40,24,diabetes,300,Tofu Curry,150,15.0,5,8.0,"diabetes,heart,obesity,normal",dinner,60,4
+210,45,26,diabetes,350,Tofu Curry,150,15.0,5,8.0,"diabetes,heart,obesity,normal",dinner,60,5
+211,35,22,diabetes,250,Egg Curry (2 eggs),180,12.0,5,12.0,"diabetes,normal",dinner,40,3
+212,40,24,diabetes,300,Egg Curry (2 eggs),180,12.0,5,12.0,"diabetes,normal",dinner,40,4
+213,45,26,diabetes,350,Egg Curry (2 eggs),180,12.0,5,12.0,"diabetes,normal",dinner,40,5
+214,35,22,diabetes,250,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,3
+215,40,24,diabetes,300,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,4
+216,45,26,diabetes,350,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,5
+217,35,22,diabetes,250,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,3
+218,40,24,diabetes,300,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,4
+219,45,26,diabetes,350,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,5
+220,35,22,diabetes,250,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,3
+221,40,24,diabetes,300,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,4
+222,45,26,diabetes,350,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,5
+223,35,22,diabetes,250,Grilled Fish,180,25.0,0,8.0,"diabetes,hypertension,heart,bp,normal",dinner,90,3
+224,40,24,diabetes,300,Grilled Fish,180,25.0,0,8.0,"diabetes,hypertension,heart,bp,normal",dinner,90,4
+225,45,26,diabetes,350,Grilled Fish,180,25.0,0,8.0,"diabetes,hypertension,heart,bp,normal",dinner,90,5
+226,35,22,diabetes,250,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,3
+227,40,24,diabetes,300,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,4
+228,45,26,diabetes,350,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,5
+229,35,22,diabetes,250,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,3
+230,40,24,diabetes,300,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,4
+231,45,26,diabetes,350,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,5
+232,35,22,hypertension,250,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,3
+233,40,24,hypertension,300,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,4
+234,45,26,hypertension,350,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,5
+235,35,22,hypertension,250,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,3
+236,40,24,hypertension,300,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,4
+237,45,26,hypertension,350,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,5
+238,35,22,hypertension,250,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,3
+239,40,24,hypertension,300,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,4
+240,45,26,hypertension,350,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,5
+241,35,22,hypertension,250,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,3
+242,40,24,hypertension,300,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,4
+243,45,26,hypertension,350,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,5
+244,35,22,hypertension,250,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,3
+245,40,24,hypertension,300,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,4
+246,45,26,hypertension,350,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,5
+247,35,22,hypertension,250,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,3
+248,40,24,hypertension,300,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,4
+249,45,26,hypertension,350,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,5
+250,35,22,hypertension,250,Banana,105,1.3,27,0.3,"hypertension,bp,normal",morning,15,3
+251,40,24,hypertension,300,Banana,105,1.3,27,0.3,"hypertension,bp,normal",morning,15,4
+252,45,26,hypertension,350,Banana,105,1.3,27,0.3,"hypertension,bp,normal",morning,15,5
+253,35,22,hypertension,250,Watermelon,85,1.0,21,0.2,"hypertension,bp,obesity,normal",morning,25,3
+254,40,24,hypertension,300,Watermelon,85,1.0,21,0.2,"hypertension,bp,obesity,normal",morning,25,4
+255,45,26,hypertension,350,Watermelon,85,1.0,21,0.2,"hypertension,bp,obesity,normal",morning,25,5
+256,35,22,hypertension,250,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,3
+257,40,24,hypertension,300,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,4
+258,45,26,hypertension,350,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,5
+259,35,22,hypertension,250,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,3
+260,40,24,hypertension,300,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,4
+261,45,26,hypertension,350,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,5
+262,35,22,hypertension,250,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,3
+263,40,24,hypertension,300,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,4
+264,45,26,hypertension,350,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,5
+265,35,22,hypertension,250,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,3
+266,40,24,hypertension,300,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,4
+267,45,26,hypertension,350,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,5
+268,35,22,hypertension,250,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,3
+269,40,24,hypertension,300,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,4
+270,45,26,hypertension,350,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,5
+271,35,22,hypertension,250,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,3
+272,40,24,hypertension,300,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,4
+273,45,26,hypertension,350,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,5
+274,35,22,hypertension,250,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,3
+275,40,24,hypertension,300,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,4
+276,45,26,hypertension,350,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,5
+277,35,22,hypertension,250,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,3
+278,40,24,hypertension,300,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,4
+279,45,26,hypertension,350,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,5
+280,35,22,hypertension,250,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,3
+281,40,24,hypertension,300,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,4
+282,45,26,hypertension,350,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,5
+283,35,22,hypertension,250,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,3
+284,40,24,hypertension,300,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,4
+285,45,26,hypertension,350,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,5
+286,35,22,hypertension,250,Fish (Salmon),200,22.0,0,12.0,"diabetes,hypertension,heart,bp,normal",dinner,120,3
+287,40,24,hypertension,300,Fish (Salmon),200,22.0,0,12.0,"diabetes,hypertension,heart,bp,normal",dinner,120,4
+288,45,26,hypertension,350,Fish (Salmon),200,22.0,0,12.0,"diabetes,hypertension,heart,bp,normal",dinner,120,5
+289,35,22,hypertension,250,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,3
+290,40,24,hypertension,300,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,4
+291,45,26,hypertension,350,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,5
+292,35,22,hypertension,250,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,3
+293,40,24,hypertension,300,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,4
+294,45,26,hypertension,350,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,5
+295,35,22,hypertension,250,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,3
+296,40,24,hypertension,300,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,4
+297,45,26,hypertension,350,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,5
+298,35,22,hypertension,250,Grilled Fish,180,25.0,0,8.0,"diabetes,hypertension,heart,bp,normal",dinner,90,3
+299,40,24,hypertension,300,Grilled Fish,180,25.0,0,8.0,"diabetes,hypertension,heart,bp,normal",dinner,90,4
+300,45,26,hypertension,350,Grilled Fish,180,25.0,0,8.0,"diabetes,hypertension,heart,bp,normal",dinner,90,5
+301,35,22,hypertension,250,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,3
+302,40,24,hypertension,300,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,4
+303,45,26,hypertension,350,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,5
+304,35,22,hypertension,250,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,3
+305,40,24,hypertension,300,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,4
+306,45,26,hypertension,350,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,5
+307,35,22,hypertension,250,Coconut Water,45,2.0,9,0.0,"hypertension,bp,obesity,normal",afternoon,25,3
+308,40,24,hypertension,300,Coconut Water,45,2.0,9,0.0,"hypertension,bp,obesity,normal",afternoon,25,4
+309,45,26,hypertension,350,Coconut Water,45,2.0,9,0.0,"hypertension,bp,obesity,normal",afternoon,25,5
+310,35,22,heart,250,Oats,150,5.0,27,3.0,"diabetes,heart,normal",morning,30,3
+311,40,24,heart,300,Oats,150,5.0,27,3.0,"diabetes,heart,normal",morning,30,4
+312,45,26,heart,350,Oats,150,5.0,27,3.0,"diabetes,heart,normal",morning,30,5
+313,35,22,heart,250,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,3
+314,40,24,heart,300,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,4
+315,45,26,heart,350,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,5
+316,35,22,heart,250,Almonds (10 pieces),70,3.0,3,6.0,"diabetes,heart,normal",morning,50,3
+317,40,24,heart,300,Almonds (10 pieces),70,3.0,3,6.0,"diabetes,heart,normal",morning,50,4
+318,45,26,heart,350,Almonds (10 pieces),70,3.0,3,6.0,"diabetes,heart,normal",morning,50,5
+319,35,22,heart,250,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,3
+320,40,24,heart,300,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,4
+321,45,26,heart,350,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,5
+322,35,22,heart,250,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,3
+323,40,24,heart,300,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,4
+324,45,26,heart,350,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,5
+325,35,22,heart,250,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,3
+326,40,24,heart,300,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,4
+327,45,26,heart,350,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,5
+328,35,22,heart,250,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,3
+329,40,24,heart,300,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,4
+330,45,26,heart,350,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,5
+331,35,22,heart,250,Blueberries,80,1.0,21,0.5,"diabetes,heart,normal",morning,80,3
+332,40,24,heart,300,Blueberries,80,1.0,21,0.5,"diabetes,heart,normal",morning,80,4
+333,45,26,heart,350,Blueberries,80,1.0,21,0.5,"diabetes,heart,normal",morning,80,5
+334,35,22,heart,250,Egg White Omelette,70,15.0,1,0.0,"diabetes,heart,obesity,normal",morning,40,3
+335,40,24,heart,300,Egg White Omelette,70,15.0,1,0.0,"diabetes,heart,obesity,normal",morning,40,4
+336,45,26,heart,350,Egg White Omelette,70,15.0,1,0.0,"diabetes,heart,obesity,normal",morning,40,5
+337,35,22,heart,250,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,3
+338,40,24,heart,300,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,4
+339,45,26,heart,350,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,5
+340,35,22,heart,250,Whole Wheat Toast,120,4.0,22,2.0,"diabetes,heart,normal",morning,20,3
+341,40,24,heart,300,Whole Wheat Toast,120,4.0,22,2.0,"diabetes,heart,normal",morning,20,4
+342,45,26,heart,350,Whole Wheat Toast,120,4.0,22,2.0,"diabetes,heart,normal",morning,20,5
+343,35,22,heart,250,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,3
+344,40,24,heart,300,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,4
+345,45,26,heart,350,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,5
+346,35,22,heart,250,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,3
+347,40,24,heart,300,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,4
+348,45,26,heart,350,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,5
+349,35,22,heart,250,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,3
+350,40,24,heart,300,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,4
+351,45,26,heart,350,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,5
+352,35,22,heart,250,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,3
+353,40,24,heart,300,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,4
+354,45,26,heart,350,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,5
+355,35,22,heart,250,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,3
+356,40,24,heart,300,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,4
+357,45,26,heart,350,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,5
+358,35,22,heart,250,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,3
+359,40,24,heart,300,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,4
+360,45,26,heart,350,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,5
+361,35,22,heart,250,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,3
+362,40,24,heart,300,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,4
+363,45,26,heart,350,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,5
+364,35,22,heart,250,Brown Rice,220,5.0,45,2.0,"diabetes,heart,normal",afternoon,30,3
+365,40,24,heart,300,Brown Rice,220,5.0,45,2.0,"diabetes,heart,normal",afternoon,30,4
+366,45,26,heart,350,Brown Rice,220,5.0,45,2.0,"diabetes,heart,normal",afternoon,30,5
+367,35,22,heart,250,Quinoa,180,8.0,32,3.0,"diabetes,heart,obesity,normal",afternoon,80,3
+368,40,24,heart,300,Quinoa,180,8.0,32,3.0,"diabetes,heart,obesity,normal",afternoon,80,4
+369,45,26,heart,350,Quinoa,180,8.0,32,3.0,"diabetes,heart,obesity,normal",afternoon,80,5
+370,35,22,heart,250,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,3
+371,40,24,heart,300,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,4
+372,45,26,heart,350,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,5
+373,35,22,heart,250,Chapati (Whole Wheat),120,4.0,25,2.0,"diabetes,heart,normal",afternoon,15,3
+374,40,24,heart,300,Chapati (Whole Wheat),120,4.0,25,2.0,"diabetes,heart,normal",afternoon,15,4
+375,45,26,heart,350,Chapati (Whole Wheat),120,4.0,25,2.0,"diabetes,heart,normal",afternoon,15,5
+376,35,22,heart,250,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,3
+377,40,24,heart,300,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,4
+378,45,26,heart,350,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,5
+379,35,22,heart,250,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,3
+380,40,24,heart,300,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,4
+381,45,26,heart,350,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,5
+382,35,22,heart,250,Grilled Chicken Breast,200,30.0,0,8.0,"diabetes,heart,obesity,normal",dinner,80,3
+383,40,24,heart,300,Grilled Chicken Breast,200,30.0,0,8.0,"diabetes,heart,obesity,normal",dinner,80,4
+384,45,26,heart,350,Grilled Chicken Breast,200,30.0,0,8.0,"diabetes,heart,obesity,normal",dinner,80,5
+385,35,22,heart,250,Fish (Salmon),200,22.0,0,12.0,"diabetes,hypertension,heart,bp,normal",dinner,120,3
+386,40,24,heart,300,Fish (Salmon),200,22.0,0,12.0,"diabetes,hypertension,heart,bp,normal",dinner,120,4
+387,45,26,heart,350,Fish (Salmon),200,22.0,0,12.0,"diabetes,hypertension,heart,bp,normal",dinner,120,5
+388,35,22,heart,250,Tofu Curry,150,15.0,5,8.0,"diabetes,heart,obesity,normal",dinner,60,3
+389,40,24,heart,300,Tofu Curry,150,15.0,5,8.0,"diabetes,heart,obesity,normal",dinner,60,4
+390,45,26,heart,350,Tofu Curry,150,15.0,5,8.0,"diabetes,heart,obesity,normal",dinner,60,5
+391,35,22,heart,250,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,3
+392,40,24,heart,300,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,4
+393,45,26,heart,350,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,5
+394,35,22,heart,250,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,3
+395,40,24,heart,300,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,4
+396,45,26,heart,350,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,5
+397,35,22,heart,250,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,3
+398,40,24,heart,300,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,4
+399,45,26,heart,350,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,5
+400,35,22,heart,250,Grilled Fish,180,25.0,0,8.0,"diabetes,hypertension,heart,bp,normal",dinner,90,3
+401,40,24,heart,300,Grilled Fish,180,25.0,0,8.0,"diabetes,hypertension,heart,bp,normal",dinner,90,4
+402,45,26,heart,350,Grilled Fish,180,25.0,0,8.0,"diabetes,hypertension,heart,bp,normal",dinner,90,5
+403,35,22,heart,250,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,3
+404,40,24,heart,300,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,4
+405,45,26,heart,350,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,5
+406,35,22,heart,250,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,3
+407,40,24,heart,300,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,4
+408,45,26,heart,350,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,5
+409,35,22,obesity,250,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,3
+410,40,24,obesity,300,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,4
+411,45,26,obesity,350,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,5
+412,35,22,obesity,250,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,3
+413,40,24,obesity,300,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,4
+414,45,26,obesity,350,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,5
+415,35,22,obesity,250,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,3
+416,40,24,obesity,300,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,4
+417,45,26,obesity,350,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,5
+418,35,22,obesity,250,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,3
+419,40,24,obesity,300,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,4
+420,45,26,obesity,350,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,5
+421,35,22,obesity,250,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,3
+422,40,24,obesity,300,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,4
+423,45,26,obesity,350,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,5
+424,35,22,obesity,250,Egg White Omelette,70,15.0,1,0.0,"diabetes,heart,obesity,normal",morning,40,3
+425,40,24,obesity,300,Egg White Omelette,70,15.0,1,0.0,"diabetes,heart,obesity,normal",morning,40,4
+426,45,26,obesity,350,Egg White Omelette,70,15.0,1,0.0,"diabetes,heart,obesity,normal",morning,40,5
+427,35,22,obesity,250,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,3
+428,40,24,obesity,300,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,4
+429,45,26,obesity,350,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,5
+430,35,22,obesity,250,Watermelon,85,1.0,21,0.2,"hypertension,bp,obesity,normal",morning,25,3
+431,40,24,obesity,300,Watermelon,85,1.0,21,0.2,"hypertension,bp,obesity,normal",morning,25,4
+432,45,26,obesity,350,Watermelon,85,1.0,21,0.2,"hypertension,bp,obesity,normal",morning,25,5
+433,35,22,obesity,250,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,3
+434,40,24,obesity,300,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,4
+435,45,26,obesity,350,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,5
+436,35,22,obesity,250,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,3
+437,40,24,obesity,300,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,4
+438,45,26,obesity,350,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,5
+439,35,22,obesity,250,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,3
+440,40,24,obesity,300,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,4
+441,45,26,obesity,350,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,5
+442,35,22,obesity,250,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,3
+443,40,24,obesity,300,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,4
+444,45,26,obesity,350,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,5
+445,35,22,obesity,250,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,3
+446,40,24,obesity,300,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,4
+447,45,26,obesity,350,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,5
+448,35,22,obesity,250,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,3
+449,40,24,obesity,300,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,4
+450,45,26,obesity,350,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,5
+451,35,22,obesity,250,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,3
+452,40,24,obesity,300,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,4
+453,45,26,obesity,350,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,5
+454,35,22,obesity,250,Quinoa,180,8.0,32,3.0,"diabetes,heart,obesity,normal",afternoon,80,3
+455,40,24,obesity,300,Quinoa,180,8.0,32,3.0,"diabetes,heart,obesity,normal",afternoon,80,4
+456,45,26,obesity,350,Quinoa,180,8.0,32,3.0,"diabetes,heart,obesity,normal",afternoon,80,5
+457,35,22,obesity,250,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,3
+458,40,24,obesity,300,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,4
+459,45,26,obesity,350,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,5
+460,35,22,obesity,250,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,3
+461,40,24,obesity,300,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,4
+462,45,26,obesity,350,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,5
+463,35,22,obesity,250,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,3
+464,40,24,obesity,300,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,4
+465,45,26,obesity,350,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,5
+466,35,22,obesity,250,Grilled Chicken Breast,200,30.0,0,8.0,"diabetes,heart,obesity,normal",dinner,80,3
+467,40,24,obesity,300,Grilled Chicken Breast,200,30.0,0,8.0,"diabetes,heart,obesity,normal",dinner,80,4
+468,45,26,obesity,350,Grilled Chicken Breast,200,30.0,0,8.0,"diabetes,heart,obesity,normal",dinner,80,5
+469,35,22,obesity,250,Tofu Curry,150,15.0,5,8.0,"diabetes,heart,obesity,normal",dinner,60,3
+470,40,24,obesity,300,Tofu Curry,150,15.0,5,8.0,"diabetes,heart,obesity,normal",dinner,60,4
+471,45,26,obesity,350,Tofu Curry,150,15.0,5,8.0,"diabetes,heart,obesity,normal",dinner,60,5
+472,35,22,obesity,250,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,3
+473,40,24,obesity,300,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,4
+474,45,26,obesity,350,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,5
+475,35,22,obesity,250,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,3
+476,40,24,obesity,300,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,4
+477,45,26,obesity,350,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,5
+478,35,22,obesity,250,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,3
+479,40,24,obesity,300,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,4
+480,45,26,obesity,350,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,5
+481,35,22,obesity,250,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,3
+482,40,24,obesity,300,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,4
+483,45,26,obesity,350,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,5
+484,35,22,obesity,250,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,3
+485,40,24,obesity,300,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,4
+486,45,26,obesity,350,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,5
+487,35,22,obesity,250,Coconut Water,45,2.0,9,0.0,"hypertension,bp,obesity,normal",afternoon,25,3
+488,40,24,obesity,300,Coconut Water,45,2.0,9,0.0,"hypertension,bp,obesity,normal",afternoon,25,4
+489,45,26,obesity,350,Coconut Water,45,2.0,9,0.0,"hypertension,bp,obesity,normal",afternoon,25,5
+490,35,22,bp,250,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,3
+491,40,24,bp,300,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,4
+492,45,26,bp,350,Green Tea,2,0.0,0,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,5
+493,35,22,bp,250,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,3
+494,40,24,bp,300,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,4
+495,45,26,bp,350,Apple,95,0.5,25,0.3,"diabetes,hypertension,heart,obesity,bp,normal",morning,25,5
+496,35,22,bp,250,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,3
+497,40,24,bp,300,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,4
+498,45,26,bp,350,Orange,62,1.2,15,0.2,"diabetes,hypertension,heart,obesity,bp,normal",morning,20,5
+499,35,22,bp,250,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,3
+500,40,24,bp,300,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,4
+501,45,26,bp,350,Guava,68,2.6,14,1.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,30,5
+502,35,22,bp,250,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,3
+503,40,24,bp,300,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,4
+504,45,26,bp,350,Papaya,60,0.6,15,0.1,"diabetes,hypertension,heart,obesity,bp,normal",morning,35,5
+505,35,22,bp,250,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,3
+506,40,24,bp,300,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,4
+507,45,26,bp,350,Lemon Water,10,0.0,2,0.0,"diabetes,hypertension,heart,obesity,bp,normal",morning,5,5
+508,35,22,bp,250,Banana,105,1.3,27,0.3,"hypertension,bp,normal",morning,15,3
+509,40,24,bp,300,Banana,105,1.3,27,0.3,"hypertension,bp,normal",morning,15,4
+510,45,26,bp,350,Banana,105,1.3,27,0.3,"hypertension,bp,normal",morning,15,5
+511,35,22,bp,250,Watermelon,85,1.0,21,0.2,"hypertension,bp,obesity,normal",morning,25,3
+512,40,24,bp,300,Watermelon,85,1.0,21,0.2,"hypertension,bp,obesity,normal",morning,25,4
+513,45,26,bp,350,Watermelon,85,1.0,21,0.2,"hypertension,bp,obesity,normal",morning,25,5
+514,35,22,bp,250,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,3
+515,40,24,bp,300,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,4
+516,45,26,bp,350,Broccoli,55,4.6,11,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,60,5
+517,35,22,bp,250,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,3
+518,40,24,bp,300,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,4
+519,45,26,bp,350,Spinach,40,3.0,4,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,5
+520,35,22,bp,250,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,3
+521,40,24,bp,300,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,4
+522,45,26,bp,350,Cabbage,25,1.3,6,0.1,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,5
+523,35,22,bp,250,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,3
+524,40,24,bp,300,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,4
+525,45,26,bp,350,Carrot,50,1.0,12,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,5
+526,35,22,bp,250,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,3
+527,40,24,bp,300,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,4
+528,45,26,bp,350,Cucumber,45,1.0,11,0.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,20,5
+529,35,22,bp,250,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,3
+530,40,24,bp,300,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,4
+531,45,26,bp,350,Beans,120,8.0,22,0.5,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,40,5
+532,35,22,bp,250,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,3
+533,40,24,bp,300,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,4
+534,45,26,bp,350,Peas,118,8.0,21,0.6,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,35,5
+535,35,22,bp,250,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,3
+536,40,24,bp,300,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,4
+537,45,26,bp,350,Dal (Lentils),180,10.0,25,6.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,25,5
+538,35,22,bp,250,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,3
+539,40,24,bp,300,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,4
+540,45,26,bp,350,Mixed Vegetable Salad,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,50,5
+541,35,22,bp,250,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,3
+542,40,24,bp,300,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,4
+543,45,26,bp,350,Sprouts Salad,100,7.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,30,5
+544,35,22,bp,250,Fish (Salmon),200,22.0,0,12.0,"diabetes,hypertension,heart,bp,normal",dinner,120,3
+545,40,24,bp,300,Fish (Salmon),200,22.0,0,12.0,"diabetes,hypertension,heart,bp,normal",dinner,120,4
+546,45,26,bp,350,Fish (Salmon),200,22.0,0,12.0,"diabetes,hypertension,heart,bp,normal",dinner,120,5
+547,35,22,bp,250,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,3
+548,40,24,bp,300,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,4
+549,45,26,bp,350,Vegetable Soup,80,3.0,15,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,35,5
+550,35,22,bp,250,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,3
+551,40,24,bp,300,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,4
+552,45,26,bp,350,Tomato Soup,60,2.0,12,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,30,5
+553,35,22,bp,250,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,3
+554,40,24,bp,300,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,4
+555,45,26,bp,350,Steamed Vegetables,100,4.0,20,1.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,40,5
+556,35,22,bp,250,Grilled Fish,180,25.0,0,8.0,"diabetes,hypertension,heart,bp,normal",dinner,90,3
+557,40,24,bp,300,Grilled Fish,180,25.0,0,8.0,"diabetes,hypertension,heart,bp,normal",dinner,90,4
+558,45,26,bp,350,Grilled Fish,180,25.0,0,8.0,"diabetes,hypertension,heart,bp,normal",dinner,90,5
+559,35,22,bp,250,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,3
+560,40,24,bp,300,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,4
+561,45,26,bp,350,Mushroom Stir Fry,120,5.0,15,4.0,"diabetes,hypertension,heart,obesity,bp,normal",dinner,50,5
+562,35,22,bp,250,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,3
+563,40,24,bp,300,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,4
+564,45,26,bp,350,Buttermilk,40,3.0,4,1.0,"diabetes,hypertension,heart,obesity,bp,normal",afternoon,15,5
+565,35,22,bp,250,Coconut Water,45,2.0,9,0.0,"hypertension,bp,obesity,normal",afternoon,25,3
+566,40,24,bp,300,Coconut Water,45,2.0,9,0.0,"hypertension,bp,obesity,normal",afternoon,25,4
+567,45,26,bp,350,Coconut Water,45,2.0,9,0.0,"hypertension,bp,obesity,normal",afternoon,25,5

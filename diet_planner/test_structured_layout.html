@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Structured Dashboard Layout Test</title>
+    <style>
+        body {
+            background: #1e293b;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            margin: 0;
+        }
+        
+        .progress-dashboard {
+            background: rgba(15,23,42,0.9);
+            border: 1px solid rgba(59,130,246,0.25);
+            border-radius: 16px;
+            padding: 32px;
+            margin: 20px auto;
+            max-width: 1000px;
+        }
+        
+        .dashboard-content-split {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+            min-height: 300px;
+        }
+        
+        /* LEFT SECTION - Progress Circle and Stats */
+        .progress-left-section {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            max-width: 400px;
+        }
+        
+        .progress-circle {
+            position: relative;
+        }
+        
+        .circle-chart svg {
+            filter: drop-shadow(0 8px 16px rgba(0,0,0,0.25));
+        }
+        
+        .circle-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+        }
+        
+        .percentage {
+            font-size: 32px;
+            font-weight: bold;
+            color: #f8fafc;
+        }
+        
+        .label {
+            font-size: 14px;
+            color: #94a3b8;
+            margin-top: 4px;
+        }
+        
+        .dashboard-stats {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            text-align: center;
+            width: 100%;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-value {
+            font-size: 18px;
+            font-weight: 400;
+            color: #f8fafc;
+            margin-bottom: 4px;
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            color: #94a3b8;
+        }
+        
+        /* RIGHT SECTION - Bar Graph */
+        .progress-right-section {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            max-width: 500px;
+        }
+        
+        .weekly-bars {
+            display: flex;
+            align-items: end;
+            justify-content: center;
+            gap: 20px;
+            height: 150px;
+            width: 100%;
+            padding: 10px 0;
+        }
+        
+        .day-bar {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            flex: 1;
+            max-width: 60px;
+        }
+        
+        .bar {
+            width: 45px;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+        
+        .bar.complete {
+            background: #10b981;
+        }
+        
+        .bar.incomplete {
+            background: #3b82f6;
+        }
+        
+        .day-label {
+            font-size: 12px;
+            color: #94a3b8;
+            font-weight: 500;
+            text-transform: uppercase;
+            margin-top: 8px;
+        }
+        
+        .meal-count {
+            font-size: 11px;
+            color: #64748b;
+            font-weight: 400;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .dashboard-content-split {
+                flex-direction: column;
+                gap: 40px;
+                align-items: center;
+            }
+            
+            .progress-left-section,
+            .progress-right-section {
+                max-width: 100%;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Structured Dashboard Layout - Left & Right Sections</h1>
+    
+    <div class="progress-dashboard">
+        <div class="dashboard-content-split">
+            <!-- LEFT SECTION - Progress Circle and Stats -->
+            <div class="progress-left-section">
+                <div class="progress-circle">
+                    <svg width="200" height="200" viewBox="0 0 200 200">
+                        <!-- Background circle -->
+                        <circle
+                            cx="100"
+                            cy="100"
+                            r="80"
+                            fill="none"
+                            stroke="rgba(59,130,246,0.2)"
+                            stroke-width="20"
+                        />
+                        <!-- Progress circle (62% = 310.33 out of 502.65) -->
+                        <circle
+                            cx="100"
+                            cy="100"
+                            r="80"
+                            fill="none"
+                            stroke="#10b981"
+                            stroke-width="20"
+                            stroke-dasharray="310.33 502.65"
+                            stroke-dashoffset="125.66"
+                            transform="rotate(-90 100 100)"
+                        />
+                    </svg>
+                    <div class="circle-text">
+                        <div class="percentage">62%</div>
+                        <div class="label">Weekly Goal</div>
+                    </div>
+                </div>
+                
+                <div class="dashboard-stats">
+                    <div class="stat-item">
+                        <div class="stat-value">4124 / 6537</div>
+                        <div class="stat-label">kcal consumed this week</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">13 / 21</div>
+                        <div class="stat-label">meals consumed</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- RIGHT SECTION - Bar Graph -->
+            <div class="progress-right-section">
+                <div class="weekly-bars">
+                    <!-- Sunday: 2/3 meals = 75px -->
+                    <div class="day-bar">
+                        <div class="bar incomplete" style="height: 75px;"></div>
+                        <div class="day-label">SUN</div>
+                        <div class="meal-count">2/3</div>
+                    </div>
+                    
+                    <!-- Monday: 1/3 meals = 40px (SHORT) -->
+                    <div class="day-bar">
+                        <div class="bar incomplete" style="height: 40px;"></div>
+                        <div class="day-label">MON</div>
+                        <div class="meal-count">1/3</div>
+                    </div>
+                    
+                    <!-- Tuesday: 1/3 meals = 40px (SHORT) -->
+                    <div class="day-bar">
+                        <div class="bar incomplete" style="height: 40px;"></div>
+                        <div class="day-label">TUE</div>
+                        <div class="meal-count">1/3</div>
+                    </div>
+                    
+                    <!-- Wednesday: 2/3 meals = 75px -->
+                    <div class="day-bar">
+                        <div class="bar incomplete" style="height: 75px;"></div>
+                        <div class="day-label">WED</div>
+                        <div class="meal-count">2/3</div>
+                    </div>
+                    
+                    <!-- Thursday: 2/3 meals = 75px -->
+                    <div class="day-bar">
+                        <div class="bar incomplete" style="height: 75px;"></div>
+                        <div class="day-label">THU</div>
+                        <div class="meal-count">2/3</div>
+                    </div>
+                    
+                    <!-- Friday: 3/3 meals = 100px (FULL, GREEN) -->
+                    <div class="day-bar">
+                        <div class="bar complete" style="height: 100px;"></div>
+                        <div class="day-label">FRI</div>
+                        <div class="meal-count">3/3</div>
+                    </div>
+                    
+                    <!-- Saturday: 2/3 meals = 75px -->
+                    <div class="day-bar">
+                        <div class="bar incomplete" style="height: 75px;"></div>
+                        <div class="day-label">SAT</div>
+                        <div class="meal-count">2/3</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div style="margin-top: 30px; text-align: center; color: #94a3b8;">
+        <h2>Layout Structure:</h2>
+        <p><strong>LEFT:</strong> Progress circle (62%) + Statistics (calories & meals)</p>
+        <p><strong>RIGHT:</strong> Bar graph showing daily progress (Sun-Sat)</p>
+        <p><strong>Responsive:</strong> Stacks vertically on mobile devices</p>
+    </div>
+</body>
+</html>

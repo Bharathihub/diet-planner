@@ -1,0 +1,250 @@
+user_id,age,bmi,condition,budget,food,calories,protein,carbs,fat,safe_for,meal,price,rating
+1,30,22,diabetes,200,Steel Cut Oats,150,5,27,3.0,diabetes,morning,40,3
+2,40,24,diabetes,300,Steel Cut Oats,150,5,27,3.0,diabetes,morning,40,4
+3,50,26,diabetes,400,Steel Cut Oats,150,5,27,3.0,diabetes,morning,40,5
+4,30,22,diabetes,200,Chia Seed Pudding,120,4,12,8.0,diabetes,morning,60,3
+5,40,24,diabetes,300,Chia Seed Pudding,120,4,12,8.0,diabetes,morning,60,4
+6,50,26,diabetes,400,Chia Seed Pudding,120,4,12,8.0,diabetes,morning,60,5
+7,30,22,diabetes,200,Almond Milk,40,1,2,3.0,diabetes,morning,50,3
+8,40,24,diabetes,300,Almond Milk,40,1,2,3.0,diabetes,morning,50,4
+9,50,26,diabetes,400,Almond Milk,40,1,2,3.0,diabetes,morning,50,5
+10,30,22,diabetes,200,Berries Mix,70,1,18,0.5,diabetes,morning,80,3
+11,40,24,diabetes,300,Berries Mix,70,1,18,0.5,diabetes,morning,80,4
+12,50,26,diabetes,400,Berries Mix,70,1,18,0.5,diabetes,morning,80,5
+13,30,22,diabetes,200,Greek Yogurt (Plain),100,17,6,0.0,diabetes,morning,60,3
+14,40,24,diabetes,300,Greek Yogurt (Plain),100,17,6,0.0,diabetes,morning,60,4
+15,50,26,diabetes,400,Greek Yogurt (Plain),100,17,6,0.0,diabetes,morning,60,5
+16,30,22,diabetes,200,Flaxseed,55,2,3,4.0,diabetes,morning,70,3
+17,40,24,diabetes,300,Flaxseed,55,2,3,4.0,diabetes,morning,70,4
+18,50,26,diabetes,400,Flaxseed,55,2,3,4.0,diabetes,morning,70,5
+19,30,22,diabetes,200,Cinnamon Tea,2,0,0,0.0,diabetes,morning,25,3
+20,40,24,diabetes,300,Cinnamon Tea,2,0,0,0.0,diabetes,morning,25,4
+21,50,26,diabetes,400,Cinnamon Tea,2,0,0,0.0,diabetes,morning,25,5
+22,30,22,diabetes,200,Quinoa Salad,180,8,32,3.0,diabetes,afternoon,90,3
+23,40,24,diabetes,300,Quinoa Salad,180,8,32,3.0,diabetes,afternoon,90,4
+24,50,26,diabetes,400,Quinoa Salad,180,8,32,3.0,diabetes,afternoon,90,5
+25,30,22,diabetes,200,Cauliflower Rice,25,2,5,0.0,diabetes,afternoon,40,3
+26,40,24,diabetes,300,Cauliflower Rice,25,2,5,0.0,diabetes,afternoon,40,4
+27,50,26,diabetes,400,Cauliflower Rice,25,2,5,0.0,diabetes,afternoon,40,5
+28,30,22,diabetes,200,Lentil Soup,160,12,28,1.0,diabetes,afternoon,35,3
+29,40,24,diabetes,300,Lentil Soup,160,12,28,1.0,diabetes,afternoon,35,4
+30,50,26,diabetes,400,Lentil Soup,160,12,28,1.0,diabetes,afternoon,35,5
+31,30,22,diabetes,200,Kale Salad,50,3,10,1.0,diabetes,afternoon,45,3
+32,40,24,diabetes,300,Kale Salad,50,3,10,1.0,diabetes,afternoon,45,4
+33,50,26,diabetes,400,Kale Salad,50,3,10,1.0,diabetes,afternoon,45,5
+34,30,22,diabetes,200,Chickpea Curry,140,8,22,3.0,diabetes,afternoon,40,3
+35,40,24,diabetes,300,Chickpea Curry,140,8,22,3.0,diabetes,afternoon,40,4
+36,50,26,diabetes,400,Chickpea Curry,140,8,22,3.0,diabetes,afternoon,40,5
+37,30,22,diabetes,200,Bitter Gourd,20,1,4,0.0,diabetes,afternoon,30,3
+38,40,24,diabetes,300,Bitter Gourd,20,1,4,0.0,diabetes,afternoon,30,4
+39,50,26,diabetes,400,Bitter Gourd,20,1,4,0.0,diabetes,afternoon,30,5
+40,30,22,diabetes,200,Methi Leaves,30,3,6,0.0,diabetes,afternoon,25,3
+41,40,24,diabetes,300,Methi Leaves,30,3,6,0.0,diabetes,afternoon,25,4
+42,50,26,diabetes,400,Methi Leaves,30,3,6,0.0,diabetes,afternoon,25,5
+43,30,22,diabetes,200,Grilled Salmon,200,25,0,10.0,diabetes,dinner,150,3
+44,40,24,diabetes,300,Grilled Salmon,200,25,0,10.0,diabetes,dinner,150,4
+45,50,26,diabetes,400,Grilled Salmon,200,25,0,10.0,diabetes,dinner,150,5
+46,30,22,diabetes,200,Steamed Broccoli,55,4,11,1.0,diabetes,dinner,50,3
+47,40,24,diabetes,300,Steamed Broccoli,55,4,11,1.0,diabetes,dinner,50,4
+48,50,26,diabetes,400,Steamed Broccoli,55,4,11,1.0,diabetes,dinner,50,5
+49,30,22,diabetes,200,Tofu Stir Fry,120,12,8,6.0,diabetes,dinner,70,3
+50,40,24,diabetes,300,Tofu Stir Fry,120,12,8,6.0,diabetes,dinner,70,4
+51,50,26,diabetes,400,Tofu Stir Fry,120,12,8,6.0,diabetes,dinner,70,5
+52,30,22,diabetes,200,Zucchini Noodles,40,3,8,0.0,diabetes,dinner,60,3
+53,40,24,diabetes,300,Zucchini Noodles,40,3,8,0.0,diabetes,dinner,60,4
+54,50,26,diabetes,400,Zucchini Noodles,40,3,8,0.0,diabetes,dinner,60,5
+55,30,22,diabetes,200,Cabbage Soup,35,2,8,0.0,diabetes,dinner,30,3
+56,40,24,diabetes,300,Cabbage Soup,35,2,8,0.0,diabetes,dinner,30,4
+57,50,26,diabetes,400,Cabbage Soup,35,2,8,0.0,diabetes,dinner,30,5
+58,30,22,heart,200,Oatmeal with Walnuts,180,6,30,6.0,heart,morning,50,3
+59,40,24,heart,300,Oatmeal with Walnuts,180,6,30,6.0,heart,morning,50,4
+60,50,26,heart,400,Oatmeal with Walnuts,180,6,30,6.0,heart,morning,50,5
+61,30,22,heart,200,Green Smoothie,120,3,25,2.0,heart,morning,70,3
+62,40,24,heart,300,Green Smoothie,120,3,25,2.0,heart,morning,70,4
+63,50,26,heart,400,Green Smoothie,120,3,25,2.0,heart,morning,70,5
+64,30,22,heart,200,Avocado Toast,200,6,20,12.0,heart,morning,80,3
+65,40,24,heart,300,Avocado Toast,200,6,20,12.0,heart,morning,80,4
+66,50,26,heart,400,Avocado Toast,200,6,20,12.0,heart,morning,80,5
+67,30,22,heart,200,Pomegranate Juice,80,1,20,0.0,heart,morning,60,3
+68,40,24,heart,300,Pomegranate Juice,80,1,20,0.0,heart,morning,60,4
+69,50,26,heart,400,Pomegranate Juice,80,1,20,0.0,heart,morning,60,5
+70,30,22,heart,200,Omega-3 Eggs,90,8,1,6.0,heart,morning,50,3
+71,40,24,heart,300,Omega-3 Eggs,90,8,1,6.0,heart,morning,50,4
+72,50,26,heart,400,Omega-3 Eggs,90,8,1,6.0,heart,morning,50,5
+73,30,22,heart,200,Dark Chocolate (70%),60,1,8,4.0,heart,morning,40,3
+74,40,24,heart,300,Dark Chocolate (70%),60,1,8,4.0,heart,morning,40,4
+75,50,26,heart,400,Dark Chocolate (70%),60,1,8,4.0,heart,morning,40,5
+76,30,22,heart,200,Salmon Salad,220,20,8,12.0,heart,afternoon,120,3
+77,40,24,heart,300,Salmon Salad,220,20,8,12.0,heart,afternoon,120,4
+78,50,26,heart,400,Salmon Salad,220,20,8,12.0,heart,afternoon,120,5
+79,30,22,heart,200,Olive Oil Dressing,40,0,0,4.0,heart,afternoon,30,3
+80,40,24,heart,300,Olive Oil Dressing,40,0,0,4.0,heart,afternoon,30,4
+81,50,26,heart,400,Olive Oil Dressing,40,0,0,4.0,heart,afternoon,30,5
+82,30,22,heart,200,Spinach Soup,60,4,8,2.0,heart,afternoon,40,3
+83,40,24,heart,300,Spinach Soup,60,4,8,2.0,heart,afternoon,40,4
+84,50,26,heart,400,Spinach Soup,60,4,8,2.0,heart,afternoon,40,5
+85,30,22,heart,200,Artichoke Hearts,45,3,10,0.0,heart,afternoon,70,3
+86,40,24,heart,300,Artichoke Hearts,45,3,10,0.0,heart,afternoon,70,4
+87,50,26,heart,400,Artichoke Hearts,45,3,10,0.0,heart,afternoon,70,5
+88,30,22,heart,200,Red Wine (1 glass),85,0,3,0.0,heart,afternoon,100,3
+89,40,24,heart,300,Red Wine (1 glass),85,0,3,0.0,heart,afternoon,100,4
+90,50,26,heart,400,Red Wine (1 glass),85,0,3,0.0,heart,afternoon,100,5
+91,30,22,heart,200,Beet Salad,75,3,17,0.0,heart,afternoon,50,3
+92,40,24,heart,300,Beet Salad,75,3,17,0.0,heart,afternoon,50,4
+93,50,26,heart,400,Beet Salad,75,3,17,0.0,heart,afternoon,50,5
+94,30,22,heart,200,Grilled Mackerel,180,20,0,10.0,heart,dinner,100,3
+95,40,24,heart,300,Grilled Mackerel,180,20,0,10.0,heart,dinner,100,4
+96,50,26,heart,400,Grilled Mackerel,180,20,0,10.0,heart,dinner,100,5
+97,30,22,heart,200,Asparagus,40,4,8,0.0,heart,dinner,80,3
+98,40,24,heart,300,Asparagus,40,4,8,0.0,heart,dinner,80,4
+99,50,26,heart,400,Asparagus,40,4,8,0.0,heart,dinner,80,5
+100,30,22,heart,200,Garlic Roasted Vegetables,100,3,20,2.0,heart,dinner,60,3
+101,40,24,heart,300,Garlic Roasted Vegetables,100,3,20,2.0,heart,dinner,60,4
+102,50,26,heart,400,Garlic Roasted Vegetables,100,3,20,2.0,heart,dinner,60,5
+103,30,22,heart,200,Herbal Tea,2,0,0,0.0,heart,dinner,30,3
+104,40,24,heart,300,Herbal Tea,2,0,0,0.0,heart,dinner,30,4
+105,50,26,heart,400,Herbal Tea,2,0,0,0.0,heart,dinner,30,5
+106,30,22,obesity,200,Black Coffee,5,0,0,0.0,obesity,morning,15,3
+107,40,24,obesity,300,Black Coffee,5,0,0,0.0,obesity,morning,15,4
+108,50,26,obesity,400,Black Coffee,5,0,0,0.0,obesity,morning,15,5
+109,30,22,obesity,200,Grapefruit,40,1,10,0.0,obesity,morning,35,3
+110,40,24,obesity,300,Grapefruit,40,1,10,0.0,obesity,morning,35,4
+111,50,26,obesity,400,Grapefruit,40,1,10,0.0,obesity,morning,35,5
+112,30,22,obesity,200,Cucumber Water,8,0,2,0.0,obesity,morning,10,3
+113,40,24,obesity,300,Cucumber Water,8,0,2,0.0,obesity,morning,10,4
+114,50,26,obesity,400,Cucumber Water,8,0,2,0.0,obesity,morning,10,5
+115,30,22,obesity,200,Celery Sticks,15,1,3,0.0,obesity,morning,25,3
+116,40,24,obesity,300,Celery Sticks,15,1,3,0.0,obesity,morning,25,4
+117,50,26,obesity,400,Celery Sticks,15,1,3,0.0,obesity,morning,25,5
+118,30,22,obesity,200,Protein Shake,120,25,3,1.0,obesity,morning,80,3
+119,40,24,obesity,300,Protein Shake,120,25,3,1.0,obesity,morning,80,4
+120,50,26,obesity,400,Protein Shake,120,25,3,1.0,obesity,morning,80,5
+121,30,22,obesity,200,Lemon Water,10,0,2,0.0,obesity,morning,5,3
+122,40,24,obesity,300,Lemon Water,10,0,2,0.0,obesity,morning,5,4
+123,50,26,obesity,400,Lemon Water,10,0,2,0.0,obesity,morning,5,5
+124,30,22,obesity,200,Vegetable Broth,20,2,4,0.0,obesity,afternoon,25,3
+125,40,24,obesity,300,Vegetable Broth,20,2,4,0.0,obesity,afternoon,25,4
+126,50,26,obesity,400,Vegetable Broth,20,2,4,0.0,obesity,afternoon,25,5
+127,30,22,obesity,200,Cucumber Salad,30,1,7,0.0,obesity,afternoon,30,3
+128,40,24,obesity,300,Cucumber Salad,30,1,7,0.0,obesity,afternoon,30,4
+129,50,26,obesity,400,Cucumber Salad,30,1,7,0.0,obesity,afternoon,30,5
+130,30,22,obesity,200,Lettuce Wraps,25,2,5,0.0,obesity,afternoon,35,3
+131,40,24,obesity,300,Lettuce Wraps,25,2,5,0.0,obesity,afternoon,35,4
+132,50,26,obesity,400,Lettuce Wraps,25,2,5,0.0,obesity,afternoon,35,5
+133,30,22,obesity,200,Radish Salad,20,1,4,0.0,obesity,afternoon,20,3
+134,40,24,obesity,300,Radish Salad,20,1,4,0.0,obesity,afternoon,20,4
+135,50,26,obesity,400,Radish Salad,20,1,4,0.0,obesity,afternoon,20,5
+136,30,22,obesity,200,Cabbage Rolls,60,3,12,1.0,obesity,afternoon,40,3
+137,40,24,obesity,300,Cabbage Rolls,60,3,12,1.0,obesity,afternoon,40,4
+138,50,26,obesity,400,Cabbage Rolls,60,3,12,1.0,obesity,afternoon,40,5
+139,30,22,obesity,200,Konjac Noodles,10,0,3,0.0,obesity,afternoon,50,3
+140,40,24,obesity,300,Konjac Noodles,10,0,3,0.0,obesity,afternoon,50,4
+141,50,26,obesity,400,Konjac Noodles,10,0,3,0.0,obesity,afternoon,50,5
+142,30,22,obesity,200,Grilled Chicken (skinless),140,26,0,3.0,obesity,dinner,70,3
+143,40,24,obesity,300,Grilled Chicken (skinless),140,26,0,3.0,obesity,dinner,70,4
+144,50,26,obesity,400,Grilled Chicken (skinless),140,26,0,3.0,obesity,dinner,70,5
+145,30,22,obesity,200,Steamed Vegetables,50,2,12,0.0,obesity,dinner,40,3
+146,40,24,obesity,300,Steamed Vegetables,50,2,12,0.0,obesity,dinner,40,4
+147,50,26,obesity,400,Steamed Vegetables,50,2,12,0.0,obesity,dinner,40,5
+148,30,22,obesity,200,Clear Soup,30,2,6,0.0,obesity,dinner,25,3
+149,40,24,obesity,300,Clear Soup,30,2,6,0.0,obesity,dinner,25,4
+150,50,26,obesity,400,Clear Soup,30,2,6,0.0,obesity,dinner,25,5
+151,30,22,obesity,200,Shirataki Noodles,15,1,4,0.0,obesity,dinner,60,3
+152,40,24,obesity,300,Shirataki Noodles,15,1,4,0.0,obesity,dinner,60,4
+153,50,26,obesity,400,Shirataki Noodles,15,1,4,0.0,obesity,dinner,60,5
+154,30,22,hypertension,200,Banana Smoothie,150,4,35,1.0,hypertension,morning,40,3
+155,40,24,hypertension,300,Banana Smoothie,150,4,35,1.0,hypertension,morning,40,4
+156,50,26,hypertension,400,Banana Smoothie,150,4,35,1.0,hypertension,morning,40,5
+157,30,22,hypertension,200,Potassium-rich Juice,100,2,24,0.0,hypertension,morning,50,3
+158,40,24,hypertension,300,Potassium-rich Juice,100,2,24,0.0,hypertension,morning,50,4
+159,50,26,hypertension,400,Potassium-rich Juice,100,2,24,0.0,hypertension,morning,50,5
+160,30,22,hypertension,200,Unsalted Nuts,160,6,6,14.0,hypertension,morning,80,3
+161,40,24,hypertension,300,Unsalted Nuts,160,6,6,14.0,hypertension,morning,80,4
+162,50,26,hypertension,400,Unsalted Nuts,160,6,6,14.0,hypertension,morning,80,5
+163,30,22,hypertension,200,Coconut Water,45,2,9,0.0,hypertension,morning,30,3
+164,40,24,hypertension,300,Coconut Water,45,2,9,0.0,hypertension,morning,30,4
+165,50,26,hypertension,400,Coconut Water,45,2,9,0.0,hypertension,morning,30,5
+166,30,22,hypertension,200,Melon Slices,60,1,15,0.0,hypertension,morning,35,3
+167,40,24,hypertension,300,Melon Slices,60,1,15,0.0,hypertension,morning,35,4
+168,50,26,hypertension,400,Melon Slices,60,1,15,0.0,hypertension,morning,35,5
+169,30,22,hypertension,200,Sweet Potato,100,2,23,0.0,hypertension,afternoon,25,3
+170,40,24,hypertension,300,Sweet Potato,100,2,23,0.0,hypertension,afternoon,25,4
+171,50,26,hypertension,400,Sweet Potato,100,2,23,0.0,hypertension,afternoon,25,5
+172,30,22,hypertension,200,Spinach Salad,40,3,4,0.0,hypertension,afternoon,35,3
+173,40,24,hypertension,300,Spinach Salad,40,3,4,0.0,hypertension,afternoon,35,4
+174,50,26,hypertension,400,Spinach Salad,40,3,4,0.0,hypertension,afternoon,35,5
+175,30,22,hypertension,200,Avocado Salad,160,2,9,15.0,hypertension,afternoon,70,3
+176,40,24,hypertension,300,Avocado Salad,160,2,9,15.0,hypertension,afternoon,70,4
+177,50,26,hypertension,400,Avocado Salad,160,2,9,15.0,hypertension,afternoon,70,5
+178,30,22,hypertension,200,Baked Potato,130,3,30,0.0,hypertension,afternoon,20,3
+179,40,24,hypertension,300,Baked Potato,130,3,30,0.0,hypertension,afternoon,20,4
+180,50,26,hypertension,400,Baked Potato,130,3,30,0.0,hypertension,afternoon,20,5
+181,30,22,hypertension,200,Tomato Juice (low sodium),35,2,8,0.0,hypertension,afternoon,40,3
+182,40,24,hypertension,300,Tomato Juice (low sodium),35,2,8,0.0,hypertension,afternoon,40,4
+183,50,26,hypertension,400,Tomato Juice (low sodium),35,2,8,0.0,hypertension,afternoon,40,5
+184,30,22,hypertension,200,Herb-crusted Fish,160,22,2,7.0,hypertension,dinner,90,3
+185,40,24,hypertension,300,Herb-crusted Fish,160,22,2,7.0,hypertension,dinner,90,4
+186,50,26,hypertension,400,Herb-crusted Fish,160,22,2,7.0,hypertension,dinner,90,5
+187,30,22,hypertension,200,Roasted Vegetables,80,3,18,1.0,hypertension,dinner,50,3
+188,40,24,hypertension,300,Roasted Vegetables,80,3,18,1.0,hypertension,dinner,50,4
+189,50,26,hypertension,400,Roasted Vegetables,80,3,18,1.0,hypertension,dinner,50,5
+190,30,22,hypertension,200,Quinoa Pilaf,170,6,30,3.0,hypertension,dinner,60,3
+191,40,24,hypertension,300,Quinoa Pilaf,170,6,30,3.0,hypertension,dinner,60,4
+192,50,26,hypertension,400,Quinoa Pilaf,170,6,30,3.0,hypertension,dinner,60,5
+193,30,22,hypertension,200,Herbal Infusion,5,0,1,0.0,hypertension,dinner,20,3
+194,40,24,hypertension,300,Herbal Infusion,5,0,1,0.0,hypertension,dinner,20,4
+195,50,26,hypertension,400,Herbal Infusion,5,0,1,0.0,hypertension,dinner,20,5
+196,30,22,normal,200,Whole Wheat Toast,120,4,22,2.0,normal,morning,20,3
+197,40,24,normal,300,Whole Wheat Toast,120,4,22,2.0,normal,morning,20,4
+198,50,26,normal,400,Whole Wheat Toast,120,4,22,2.0,normal,morning,20,5
+199,30,22,normal,200,Scrambled Eggs,140,12,2,10.0,normal,morning,40,3
+200,40,24,normal,300,Scrambled Eggs,140,12,2,10.0,normal,morning,40,4
+201,50,26,normal,400,Scrambled Eggs,140,12,2,10.0,normal,morning,40,5
+202,30,22,normal,200,Orange Juice,110,2,26,0.0,normal,morning,35,3
+203,40,24,normal,300,Orange Juice,110,2,26,0.0,normal,morning,35,4
+204,50,26,normal,400,Orange Juice,110,2,26,0.0,normal,morning,35,5
+205,30,22,normal,200,Butter,100,0,0,11.0,normal,morning,30,3
+206,40,24,normal,300,Butter,100,0,0,11.0,normal,morning,30,4
+207,50,26,normal,400,Butter,100,0,0,11.0,normal,morning,30,5
+208,30,22,normal,200,Milk,150,8,12,8.0,normal,morning,25,3
+209,40,24,normal,300,Milk,150,8,12,8.0,normal,morning,25,4
+210,50,26,normal,400,Milk,150,8,12,8.0,normal,morning,25,5
+211,30,22,normal,200,Cereal,130,3,27,2.0,normal,morning,40,3
+212,40,24,normal,300,Cereal,130,3,27,2.0,normal,morning,40,4
+213,50,26,normal,400,Cereal,130,3,27,2.0,normal,morning,40,5
+214,30,22,normal,200,Pancakes,200,5,30,7.0,normal,morning,50,3
+215,40,24,normal,300,Pancakes,200,5,30,7.0,normal,morning,50,4
+216,50,26,normal,400,Pancakes,200,5,30,7.0,normal,morning,50,5
+217,30,22,normal,200,Chicken Sandwich,300,25,30,12.0,normal,afternoon,80,3
+218,40,24,normal,300,Chicken Sandwich,300,25,30,12.0,normal,afternoon,80,4
+219,50,26,normal,400,Chicken Sandwich,300,25,30,12.0,normal,afternoon,80,5
+220,30,22,normal,200,French Fries,220,3,29,11.0,normal,afternoon,45,3
+221,40,24,normal,300,French Fries,220,3,29,11.0,normal,afternoon,45,4
+222,50,26,normal,400,French Fries,220,3,29,11.0,normal,afternoon,45,5
+223,30,22,normal,200,Pizza Slice,250,12,30,10.0,normal,afternoon,60,3
+224,40,24,normal,300,Pizza Slice,250,12,30,10.0,normal,afternoon,60,4
+225,50,26,normal,400,Pizza Slice,250,12,30,10.0,normal,afternoon,60,5
+226,30,22,normal,200,Pasta,200,7,40,2.0,normal,afternoon,50,3
+227,40,24,normal,300,Pasta,200,7,40,2.0,normal,afternoon,50,4
+228,50,26,normal,400,Pasta,200,7,40,2.0,normal,afternoon,50,5
+229,30,22,normal,200,Rice Bowl,180,4,36,2.0,normal,afternoon,35,3
+230,40,24,normal,300,Rice Bowl,180,4,36,2.0,normal,afternoon,35,4
+231,50,26,normal,400,Rice Bowl,180,4,36,2.0,normal,afternoon,35,5
+232,30,22,normal,200,Burger,350,20,35,18.0,normal,afternoon,90,3
+233,40,24,normal,300,Burger,350,20,35,18.0,normal,afternoon,90,4
+234,50,26,normal,400,Burger,350,20,35,18.0,normal,afternoon,90,5
+235,30,22,normal,200,Steak,280,26,0,19.0,normal,dinner,120,3
+236,40,24,normal,300,Steak,280,26,0,19.0,normal,dinner,120,4
+237,50,26,normal,400,Steak,280,26,0,19.0,normal,dinner,120,5
+238,30,22,normal,200,Mashed Potatoes,160,3,24,6.0,normal,dinner,30,3
+239,40,24,normal,300,Mashed Potatoes,160,3,24,6.0,normal,dinner,30,4
+240,50,26,normal,400,Mashed Potatoes,160,3,24,6.0,normal,dinner,30,5
+241,30,22,normal,200,Ice Cream,200,4,24,10.0,normal,dinner,50,3
+242,40,24,normal,300,Ice Cream,200,4,24,10.0,normal,dinner,50,4
+243,50,26,normal,400,Ice Cream,200,4,24,10.0,normal,dinner,50,5
+244,30,22,normal,200,Chocolate Cake,300,4,45,12.0,normal,dinner,70,3
+245,40,24,normal,300,Chocolate Cake,300,4,45,12.0,normal,dinner,70,4
+246,50,26,normal,400,Chocolate Cake,300,4,45,12.0,normal,dinner,70,5
+247,30,22,normal,200,Fried Chicken,320,24,8,22.0,normal,dinner,85,3
+248,40,24,normal,300,Fried Chicken,320,24,8,22.0,normal,dinner,85,4
+249,50,26,normal,400,Fried Chicken,320,24,8,22.0,normal,dinner,85,5

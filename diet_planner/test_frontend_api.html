@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Frontend API Test</title>
+</head>
+<body>
+    <h1>Frontend API Test</h1>
+    <div id="result"></div>
+    
+    <script>
+        async function testAPI() {
+            try {
+                const response = await fetch('http://127.0.0.1:5000/get_weekly_dashboard/1');
+                const data = await response.json();
+                
+                document.getElementById('result').innerHTML = `
+                    <h2>API Response:</h2>
+                    <p><strong>Goal:</strong> ${data.weekly_dashboard.goal_percentage}%</p>
+                    <p><strong>Calories:</strong> ${data.weekly_dashboard.total_calories_consumed}/${data.weekly_dashboard.target_calories}</p>
+                    <p><strong>Meals:</strong> ${data.weekly_dashboard.total_meals_consumed}/${data.weekly_dashboard.total_possible_meals}</p>
+                    <h3>Daily Breakdown:</h3>
+                    <ul>
+                        <li>Sunday: ${data.weekly_dashboard.daily_breakdown.Sunday.meals_consumed}/3 (${data.weekly_dashboard.daily_breakdown.Sunday.is_complete ? 'Complete' : 'Incomplete'})</li>
+                        <li>Monday: ${data.weekly_dashboard.daily_breakdown.Monday.meals_consumed}/3 (${data.weekly_dashboard.daily_breakdown.Monday.is_complete ? 'Complete' : 'Incomplete'})</li>
+                        <li>Tuesday: ${data.weekly_dashboard.daily_breakdown.Tuesday.meals_consumed}/3 (${data.weekly_dashboard.daily_breakdown.Tuesday.is_complete ? 'Complete' : 'Incomplete'})</li>
+                        <li>Wednesday: ${data.weekly_dashboard.daily_breakdown.Wednesday.meals_consumed}/3 (${data.weekly_dashboard.daily_breakdown.Wednesday.is_complete ? 'Complete' : 'Incomplete'})</li>
+                        <li>Thursday: ${data.weekly_dashboard.daily_breakdown.Thursday.meals_consumed}/3 (${data.weekly_dashboard.daily_breakdown.Thursday.is_complete ? 'Complete' : 'Incomplete'})</li>
+                        <li>Friday: ${data.weekly_dashboard.daily_breakdown.Friday.meals_consumed}/3 (${data.weekly_dashboard.daily_breakdown.Friday.is_complete ? 'Complete' : 'Incomplete'})</li>
+                        <li>Saturday: ${data.weekly_dashboard.daily_breakdown.Saturday.meals_consumed}/3 (${data.weekly_dashboard.daily_breakdown.Saturday.is_complete ? 'Complete' : 'Incomplete'})</li>
+                    </ul>
+                `;
+            } catch (error) {
+                document.getElementById('result').innerHTML = `<p style="color: red;">Error: ${error.message}</p>`;
+            }
+        }
+        
+        // Test API on page load
+        testAPI();
+    </script>
+</body>
+</html>
+</html>

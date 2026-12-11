@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diet Planner - Working Version</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            background: #f9f9f9;
+        }
+        
+        .section h2 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+        
+        input, select, button {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        
+        button {
+            background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.3);
+        }
+        
+        .food-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .food-item {
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+        
+        .food-item:hover {
+            border-color: #4CAF50;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .food-item.selected {
+            border-color: #4CAF50;
+            background: #e8f5e8;
+        }
+        
+        .meal-plan {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .day-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 15px;
+            background: white;
+        }
+        
+        .day-header {
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 10px;
+            color: #4CAF50;
+        }
+        
+        .meal-section {
+            margin-bottom: 10px;
+        }
+        
+        .meal-title {
+            font-weight: bold;
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+            color: #666;
+        }
+        
+        .meal-foods {
+            font-size: 0.8rem;
+            line-height: 1.3;
+        }
+        
+        .result {
+            margin-top: 15px;
+            padding: 15px;
+            border-radius: 5px;
+            background: #f0f8ff;
+            border-left: 4px solid #4CAF50;
+        }
+        
+        .error {
+            background: #ffe6e6;
+            border-left-color: #f44336;
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        .nav-buttons {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .nav-buttons button {
+            flex: 1;
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🥗 Diet Planner</h1>
+            <p>Your Personalized Nutrition Assistant</p>
+        </div>
+        
+        <div class="content">
+            <!-- Navigation -->
+            <div class="nav-buttons">
+                <button onclick="showSection('auth')">Login/Register</button>
+                <button onclick="showSection('foods')">Select Foods</button>
+                <button onclick="showSection('plan')">Weekly Plan</button>
+                <button onclick="showSection('dashboard')">Dashboard</button>
+            </div>
+            
+            <!-- Authentication Section -->
+            <div id="auth-section" class="section">
+                <h2>Authentication</h2>
+                
+                <div style="display: flex; gap: 20px;">
+                    <div style="flex: 1;">
+                        <h3>Register</h3>
+                        <div class="form-group">
+                            <label>Name:</label>
+                            <input type="text" id="reg-name" placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label>Age:</label>
+                            <input type="number" id="reg-age" placeholder="Enter your age">
+                        </div>
+                        <div class="form-group">
+                            <label>Weight (kg):</label>
+                            <input type="number" id="reg-weight" placeholder="Enter your weight">
+                        </div>
+                        <div class="form-group">
+                            <label>Height (cm):</label>
+                            <input type="number" id="reg-height" placeholder="Enter your height">
+                        </div>
+                        <div class="form-group">
+                            <label>Health Condition:</label>
+                            <select id="reg-health">
+                                <option value="normal">Normal</option>
+                                <option value="diabetes">Diabetes</option>
+                                <option value="bp">Blood Pressure (BP)</option>
+                                <option value="obesity">Obesity</option>
+                                <option value="heart">Heart Disease</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Dietary Preference:</label>
+                            <select id="reg-veg">
+                                <option value="vegetarian">Vegetarian</option>
+                                <option value="non-vegetarian">Non-Vegetarian</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Password:</label>
+                            <input type="password" id="reg-password" placeholder="Enter password">
+                        </div>
+                        <button onclick="register()">Register</button>
+                    </div>
+                    
+                    <div style="flex: 1;">
+                        <h3>Login</h3>
+                        <div class="form-group">
+                            <label>Name:</label>
+                            <input type="text" id="login-name" placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label>Password:</label>
+                            <input type="password" id="login-password" placeholder="Enter password">
+                        </div>
+                        <button onclick="login()">Login</button>
+                    </div>
+                </div>
+                
+                <div id="auth-result" class="result hidden"></div>
+            </div>
+            
+            <!-- Food Selection Section -->
+            <div id="foods-section" class="section hidden">
+                <h2>Select Your Preferred Foods</h2>
+                <p>Choose foods you like for each meal type. The system will include these in your meal plan along with recommended foods.</p>
+                
+                <div style="margin-bottom: 20px;">
+                    <label>Meal Type:</label>
+                    <select id="meal-type" onchange="loadFoods()">
+                        <option value="breakfast">Breakfast</option>
+                        <option value="lunch">Lunch</option>
+                        <option value="dinner">Dinner</option>
+                    </select>
+                </div>
+                
+                <div id="foods-loading" class="loading hidden">Loading foods...</div>
+                <div id="foods-grid" class="food-grid"></div>
+                
+                <button onclick="generateMealPlan()" style="margin-top: 20px;">Generate Weekly Meal Plan</button>
+                
+                <div id="foods-result" class="result hidden"></div>
+            </div>
+            
+            <!-- Weekly Plan Section -->
+            <div id="plan-section" class="section hidden">
+                <h2>Your Weekly Meal Plan</h2>
+                <p>Your personalized 7-day meal plan with calorie-adequate nutrition for your health condition.</p>
+                
+                <div id="plan-loading" class="loading hidden">Generating meal plan...</div>
+                <div id="meal-plan" class="meal-plan"></div>
+                
+                <div id="plan-result" class="result hidden"></div>
+            </div>
+            
+            <!-- Dashboard Section -->
+            <div id="dashboard-section" class="section hidden">
+                <h2>Health Dashboard</h2>
+                <p>Track your progress and view nutrition statistics.</p>
+                
+                <div id="dashboard-content">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+                        <div style="background: white; padding: 20px; border-radius: 10px; border: 1px solid #e0e0e0;">
+                            <h3>Weekly Progress</h3>
+                            <div id="weekly-progress">Loading...</div>
+                        </div>
+                        <div style="background: white; padding: 20px; border-radius: 10px; border: 1px solid #e0e0e0;">
+                            <h3>Calorie Summary</h3>
+                            <div id="calorie-summary">Loading...</div>
+                        </div>
+                        <div style="background: white; padding: 20px; border-radius: 10px; border: 1px solid #e0e0e0;">
+                            <h3>Health Status</h3>
+                            <div id="health-status">Loading...</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button onclick="loadDashboard()" style="margin-top: 20px;">Refresh Dashboard</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentUser = null;
+        let selectedFoods = {
+            breakfast: [],
+            lunch: [],
+            dinner: []
+        };
+        let weeklyMealPlan = null;
+        
+        const API_BASE = 'http://127.0.0.1:5000';
+        
+        // Show/Hide sections
+        function showSection(section) {
+            const sections = ['auth', 'foods', 'plan', 'dashboard'];
+            sections.forEach(s => {
+                document.getElementById(s + '-section').classList.add('hidden');
+            });
+            document.getElementById(section + '-section').classList.remove('hidden');
+            
+            if (section === 'foods' && currentUser) {
+                loadFoods();
+            } else if (section === 'dashboard' && currentUser) {
+                loadDashboard();
+            }
+        }
+        
+        // Authentication functions
+        async function register() {
+            const data = {
+                name: document.getElementById('reg-name').value,
+                age: parseInt(document.getElementById('reg-age').value),
+                weight: parseFloat(document.getElementById('reg-weight').value),
+                height: parseFloat(document.getElementById('reg-height').value),
+                health_conditions: document.getElementById('reg-health').value,
+                veg_type: document.getElementById('reg-veg').value,
+                password: document.getElementById('reg-password').value
+            };
+            
+            try {
+                const response = await fetch(`${API_BASE}/register`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+                
+                const result = await response.json();
+                showResult('auth-result', result.message, response.ok);
+                
+                if (response.ok) {
+                    // Auto-login after successful registration
+                    setTimeout(() => {
+                        document.getElementById('login-name').value = data.name;
+                        document.getElementById('login-password').value = data.password;
+                        login();
+                    }, 1000);
+                }
+            } catch (error) {
+                showResult('auth-result', `Error: ${error.message}`, false);
+            }
+        }
+        
+        async function login() {
+            const data = {
+                name: document.getElementById('login-name').value,
+                password: document.getElementById('login-password').value
+            };
+            
+            try {
+                const response = await fetch(`${API_BASE}/login`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+                
+                const result = await response.json();
+                showResult('auth-result', result.message, response.ok);
+                
+                if (response.ok) {
+                    currentUser = result.user;
+                    showResult('auth-result', `Welcome ${currentUser.name}! You can now select foods and generate meal plans.`, true);
+                    
+                    // Check if user has existing meal plan
+                    checkExistingMealPlan();
+                }
+            } catch (error) {
+                showResult('auth-result', `Error: ${error.message}`, false);
+            }
+        }
+        
+        // Check for existing meal plan
+        async function checkExistingMealPlan() {
+            try {
+                const response = await fetch(`${API_BASE}/get_meal_plan/${currentUser.id}`);
+                if (response.ok) {
+                    const result = await response.json();
+                    if (result.meal_plan) {
+                        weeklyMealPlan = result.meal_plan;
+                        selectedFoods = result.selected_foods || selectedFoods;
+                        showResult('auth-result', 'Existing meal plan found! You can view it in the Weekly Plan section.', true);
+                    }
+                }
+            } catch (error) {
+                console.log('No existing meal plan found');
+            }
+        }
+        
+        // Food selection functions
+        async function loadFoods() {
+            if (!currentUser) {
+                showResult('foods-result', 'Please login first!', false);
+                return;
+            }
+            
+            const mealType = document.getElementById('meal-type').value;
+            document.getElementById('foods-loading').classList.remove('hidden');
+            
+            try {
+                const response = await fetch(`${API_BASE}/available_foods/${currentUser.id}?meal_type=${mealType}`);
+                const result = await response.json();
+                
+                document.getElementById('foods-loading').classList.add('hidden');
+                
+                if (response.ok) {
+                    displayFoods(result.foods, mealType);
+                } else {
+                    showResult('foods-result', result.message, false);
+                }
+            } catch (error) {
+                document.getElementById('foods-loading').classList.add('hidden');
+                showResult('foods-result', `Error: ${error.message}`, false);
+            }
+        }
+        
+        function displayFoods(foods, mealType) {
+            const grid = document.getElementById('foods-grid');
+            grid.innerHTML = '';
+            
+            foods.forEach(food => {
+                const foodItem = document.createElement('div');
+                foodItem.className = 'food-item';
+                foodItem.innerHTML = `
+                    <strong>${food.food}</strong><br>
+                    <small>${food.calories || 150} cal</small><br>
+                    <small>P: ${food.protein || 5}g | C: ${food.carbs || 20}g | F: ${food.fat || 3}g</small>
+                `;
+                
+                // Check if already selected
+                if (selectedFoods[mealType].some(f => f.food === food.food)) {
+                    foodItem.classList.add('selected');
+                }
+                
+                foodItem.onclick = () => toggleFoodSelection(food, mealType, foodItem);
+                grid.appendChild(foodItem);
+            });
+        }
+        
+        function toggleFoodSelection(food, mealType, element) {
+            const index = selectedFoods[mealType].findIndex(f => f.food === food.food);
+            
+            if (index > -1) {
+                selectedFoods[mealType].splice(index, 1);
+                element.classList.remove('selected');
+            } else {
+                selectedFoods[mealType].push(food);
+                element.classList.add('selected');
+            }
+            
+            updateSelectionCount();
+        }
+        
+        function updateSelectionCount() {
+            const total = selectedFoods.breakfast.length + selectedFoods.lunch.length + selectedFoods.dinner.length;
+            showResult('foods-result', `Selected ${total} foods (Breakfast: ${selectedFoods.breakfast.length}, Lunch: ${selectedFoods.lunch.length}, Dinner: ${selectedFoods.dinner.length})`, true);
+        }
+        
+        // Meal plan generation
+        async function generateMealPlan() {
+            if (!currentUser) {
+                showResult('foods-result', 'Please login first!', false);
+                return;
+            }
+            
+            document.getElementById('plan-loading').classList.remove('hidden');
+            
+            try {
+                const response = await fetch(`${API_BASE}/generate_diet_plan`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        user_id: currentUser.id,
+                        selected_foods: selectedFoods
+                    })
+                });
+                
+                const result = await response.json();
+                document.getElementById('plan-loading').classList.add('hidden');
+                
+                if (response.ok) {
+                    weeklyMealPlan = result.meal_plan;
+                    displayMealPlan(result.meal_plan);
+                    showResult('foods-result', 'Meal plan generated successfully! Check the Weekly Plan section.', true);
+                    showSection('plan');
+                } else {
+                    showResult('foods-result', result.message, false);
+                }
+            } catch (error) {
+                document.getElementById('plan-loading').classList.add('hidden');
+                showResult('foods-result', `Error: ${error.message}`, false);
+            }
+        }
+        
+        function displayMealPlan(mealPlan) {
+            const container = document.getElementById('meal-plan');
+            container.innerHTML = '';
+            
+            const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+            
+            days.forEach(day => {
+                const dayCard = document.createElement('div');
+                dayCard.className = 'day-card';
+                
+                const dayMeals = mealPlan[day] || {};
+                let totalCalories = 0;
+                
+                let dayContent = `<div class="day-header">${day}</div>`;
+                
+                ['breakfast', 'lunch', 'dinner'].forEach(mealType => {
+                    const meals = dayMeals[mealType] || [];
+                    const mealCalories = meals.reduce((sum, meal) => sum + (meal.calories || 0), 0);
+                    totalCalories += mealCalories;
+                    
+                    dayContent += `
+                        <div class="meal-section">
+                            <div class="meal-title">${mealType.charAt(0).toUpperCase() + mealType.slice(1)} (${mealCalories} cal)</div>
+                            <div class="meal-foods">
+                                ${meals.map(meal => `
+                                    ${meal.isUserSelected ? '✓' : '★'} ${meal.food}
+                                `).join('<br>')}
+                            </div>
+                        </div>
+                    `;
+                });
+                
+                dayContent += `<div style="margin-top: 10px; font-weight: bold; color: #4CAF50;">Total: ${totalCalories} cal</div>`;
+                dayCard.innerHTML = dayContent;
+                container.appendChild(dayCard);
+            });
+            
+            showResult('plan-result', 'Weekly meal plan generated with calorie-adequate nutrition for your health condition!', true);
+        }
+        
+        // Dashboard functions
+        async function loadDashboard() {
+            if (!currentUser) {
+                document.getElementById('weekly-progress').innerHTML = 'Please login first';
+                return;
+            }
+            
+            try {
+                const response = await fetch(`${API_BASE}/health_dashboard/${currentUser.id}`);
+                const result = await response.json();
+                
+                if (response.ok) {
+                    document.getElementById('weekly-progress').innerHTML = `
+                        <div style="font-size: 2rem; color: #4CAF50;">${Math.round(result.weekly_goal_percentage)}%</div>
+                        <div>Weekly Goal Completed</div>
+                        <div style="margin-top: 10px; font-size: 0.9rem; color: #666;">
+                            ${result.meals_consumed}/${result.total_meals} meals consumed
+                        </div>
+                    `;
+                    
+                    document.getElementById('calorie-summary').innerHTML = `
+                        <div style="font-size: 1.5rem; color: #4CAF50;">${result.calories_consumed}/${result.total_calories}</div>
+                        <div>Calories (consumed/target)</div>
+                        <div style="margin-top: 10px; font-size: 0.9rem; color: #666;">
+                            Daily target: ${Math.round(result.total_calories / 7)} cal
+                        </div>
+                    `;
+                    
+                    document.getElementById('health-status').innerHTML = `
+                        <div style="color: #4CAF50;">✓ Health Condition: ${currentUser.health_conditions}</div>
+                        <div style="color: #4CAF50;">✓ Dietary: ${currentUser.veg_type}</div>
+                        <div style="margin-top: 10px; font-size: 0.9rem; color: #666;">
+                            BMI: ${(currentUser.weight / Math.pow(currentUser.height/100, 2)).toFixed(1)}
+                        </div>
+                    `;
+                } else {
+                    document.getElementById('weekly-progress').innerHTML = 'Error loading dashboard';
+                }
+            } catch (error) {
+                document.getElementById('weekly-progress').innerHTML = 'Error loading dashboard';
+            }
+        }
+        
+        // Utility functions
+        function showResult(elementId, message, isSuccess) {
+            const element = document.getElementById(elementId);
+            element.innerHTML = message;
+            element.className = isSuccess ? 'result' : 'result error';
+            element.classList.remove('hidden');
+        }
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            showSection('auth');
+        });
+    </script>
+</body>
+</html>

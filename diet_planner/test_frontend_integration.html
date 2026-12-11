@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mark Consumed Frontend Integration Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+            padding: 20px;
+        }
+        
+        .day-button {
+            padding: 12px 20px;
+            border-radius: 12px;
+            border: 1px solid rgba(59,130,246,0.35);
+            background: radial-gradient(circle at 20% 20%, rgba(59,130,246,0.15), rgba(15,23,42,0.9));
+            color: #e2e8f0;
+            margin: 5px;
+            cursor: pointer;
+        }
+        
+        .day-button.active {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+            border-color: #3b82f6;
+            color: #fff;
+            box-shadow: 0 10px 28px rgba(59,130,246,0.35);
+        }
+        
+        .day-button.completed {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            border-color: #10b981;
+            color: #fff;
+            box-shadow: 0 10px 28px rgba(16,185,129,0.35);
+        }
+        
+        .day-button.completed.active {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            border-color: #10b981;
+            color: #fff;
+            box-shadow: 0 10px 28px rgba(16,185,129,0.5);
+        }
+        
+        .completion-indicator {
+            margin-left: 8px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        
+        .meal-section {
+            margin: 20px 0;
+            padding: 15px;
+            background: rgba(30,41,59,0.8);
+            border-radius: 12px;
+        }
+        
+        .mark-consumed-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            border: none;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            cursor: pointer;
+            margin: 5px;
+        }
+        
+        .mark-consumed-btn:hover {
+            background: linear-gradient(135deg, #059669 0%, #047857 100%);
+        }
+        
+        .status {
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 8px;
+            background: rgba(59,130,246,0.1);
+        }
+    </style>
+</head>
+<body>
+    <h1>🎯 Mark Consumed Frontend Integration Test</h1>
+    
+    <h2>📅 Day Navigation (with completion status)</h2>
+    <div class="day-navigation">
+        <button class="day-button">Sunday</button>
+        <button class="day-button completed">Monday<span class="completion-indicator">✓</span></button>
+        <button class="day-button active">Tuesday</button>
+        <button class="day-button completed active">Wednesday<span class="completion-indicator">✓</span></button>
+        <button class="day-button">Thursday</button>
+        <button class="day-button">Friday</button>
+        <button class="day-button">Saturday</button>
+    </div>
+    
+    <h2>🍽️ Meal Sections (with Mark as Consumed buttons)</h2>
+    
+    <div class="meal-section">
+        <h3>🌅 Breakfast</h3>
+        <p>Oats, Banana, Milk</p>
+        <button class="mark-consumed-btn" onclick="markConsumed('breakfast')">Mark as Consumed</button>
+        <div id="breakfast-status" class="status">Status: Not consumed</div>
+    </div>
+    
+    <div class="meal-section">
+        <h3>🌞 Lunch</h3>
+        <p>Rice, Dal, Vegetables</p>
+        <button class="mark-consumed-btn" onclick="markConsumed('lunch')">Mark as Consumed</button>
+        <div id="lunch-status" class="status">Status: Not consumed</div>
+    </div>
+    
+    <div class="meal-section">
+        <h3>🌙 Dinner</h3>
+        <p>Roti, Curry, Salad</p>
+        <button class="mark-consumed-btn" onclick="markConsumed('dinner')">Mark as Consumed</button>
+        <div id="dinner-status" class="status">Status: Not consumed</div>
+    </div>
+    
+    <h2>📊 Expected Behavior</h2>
+    <div class="status">
+        <h3>✅ What Should Work:</h3>
+        <ul>
+            <li><strong>Green Days:</strong> Monday and Wednesday show green with ✓ (completed days)</li>
+            <li><strong>Active Days:</strong> Tuesday (normal active) and Wednesday (completed + active)</li>
+            <li><strong>Mark Consumed:</strong> Buttons should call backend API</li>
+            <li><strong>Day Updates:</strong> When 2+ meals marked, day turns green</li>
+            <li><strong>Toggle:</strong> Click again to unmark meals</li>
+        </ul>
+        
+        <h3>🎯 Integration Points:</h3>
+        <ul>
+            <li><strong>API Calls:</strong> POST /mark_consumed_for_date</li>
+            <li><strong>Status Check:</strong> GET /get_day_completion_status/{user_id}</li>
+            <li><strong>CSS Classes:</strong> .completed for green days</li>
+            <li><strong>Real-time Updates:</strong> Day color changes after marking meals</li>
+        </ul>
+    </div>
+    
+    <script>
+        let consumedMeals = {};
+        
+        function markConsumed(mealType) {
+            // Simulate API call
+            const isCurrentlyConsumed = consumedMeals[mealType] || false;
+            consumedMeals[mealType] = !isCurrentlyConsumed;
+            
+            // Update status
+            const statusDiv = document.getElementById(mealType + '-status');
+            const button = event.target;
+            
+            if (consumedMeals[mealType]) {
+                statusDiv.innerHTML = 'Status: ✅ Consumed';
+                statusDiv.style.background = 'rgba(16,185,129,0.2)';
+                button.textContent = 'Mark as Not Consumed';
+                button.style.background = 'linear-gradient(135deg, #ef4444 0%, #dc2626 100%)';
+            } else {
+                statusDiv.innerHTML = 'Status: ❌ Not consumed';
+                statusDiv.style.background = 'rgba(59,130,246,0.1)';
+                button.textContent = 'Mark as Consumed';
+                button.style.background = 'linear-gradient(135deg, #10b981 0%, #059669 100%)';
+            }
+            
+            // Check if day should be completed (2+ meals)
+            const consumedCount = Object.values(consumedMeals).filter(Boolean).length;
+            console.log(`Consumed meals: ${consumedCount}/3`);
+            
+            if (consumedCount >= 2) {
+                console.log('🟢 Day should turn GREEN (completed)');
+            } else {
+                console.log('🔴 Day should remain normal color');
+            }
+        }
+    </script>
+</body>
+</html>

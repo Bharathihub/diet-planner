@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Frontend Line Break Test</title>
+    <style>
+        .message-content {
+            background: rgba(30,41,59,0.8); 
+            border: 1px solid rgba(59,130,246,0.25);
+            border-radius: 12px; 
+            padding: 10px 12px; 
+            color: #e2e8f0;
+            white-space: pre-line;
+            margin: 10px;
+            max-width: 500px;
+        }
+        
+        .without-fix {
+            background: rgba(30,41,59,0.8); 
+            border: 1px solid rgba(255,0,0,0.25);
+            border-radius: 12px; 
+            padding: 10px 12px; 
+            color: #e2e8f0;
+            margin: 10px;
+            max-width: 500px;
+        }
+        
+        body {
+            background: #0f172a;
+            font-family: Arial, sans-serif;
+        }
+        
+        h3 {
+            color: #f8fafc;
+        }
+    </style>
+</head>
+<body>
+    <h3>✅ WITH CSS FIX (white-space: pre-line):</h3>
+    <div class="message-content">🍳 **How to Prepare Your Sunday Breakfast**
+
+Today is Sunday and your breakfast includes: Banana, Apple, Watermelon
+
+Let me guide you through preparing each item:
+
+🍌 **Banana:**
+Peel and eat fresh, or slice into oatmeal. Rich in potassium for heart health and natural energy!
+
+🍎 **Apple:**
+Wash and eat with skin for maximum fiber, or slice thinly. Great source of antioxidants and vitamin C!
+
+🍉 **Watermelon:**
+Cut into wedges, remove seeds if desired. The red flesh is hydrating and refreshing. Perfect for hot days!
+
+💡 **Sunday Breakfast Tips for bp:**
+
+• Use minimal salt - flavor with herbs
+• Include potassium-rich foods
+• Avoid processed foods
+• Stay hydrated with water
+
+✨ Enjoy your healthy Sunday breakfast! Have a wonderful day and let me know if you need help with other meals!</div>
+
+    <h3>❌ WITHOUT CSS FIX (normal text):</h3>
+    <div class="without-fix">🍳 **How to Prepare Your Sunday Breakfast**
+
+Today is Sunday and your breakfast includes: Banana, Apple, Watermelon
+
+Let me guide you through preparing each item:
+
+🍌 **Banana:**
+Peel and eat fresh, or slice into oatmeal. Rich in potassium for heart health and natural energy!
+
+🍎 **Apple:**
+Wash and eat with skin for maximum fiber, or slice thinly. Great source of antioxidants and vitamin C!
+
+🍉 **Watermelon:**
+Cut into wedges, remove seeds if desired. The red flesh is hydrating and refreshing. Perfect for hot days!
+
+💡 **Sunday Breakfast Tips for bp:**
+
+• Use minimal salt - flavor with herbs
+• Include potassium-rich foods
+• Avoid processed foods
+• Stay hydrated with water
+
+✨ Enjoy your healthy Sunday breakfast! Have a wonderful day and let me know if you need help with other meals!</div>
+
+    <h3>🎯 The Fix:</h3>
+    <div style="color: #f8fafc; margin: 10px; background: rgba(16,185,129,0.12); padding: 15px; border-radius: 8px;">
+        <strong>Added to App.css:</strong><br>
+        <code style="color: #10b981;">white-space: pre-line;</code> to <code style="color: #10b981;">.message-content</code>
+    </div>
+</body>
+</html>
