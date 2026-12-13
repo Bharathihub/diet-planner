@@ -4,7 +4,7 @@ An intelligent, personalized diet planning web application built with React and 
 
 ## 🌐 Live Demo
 
-👉 **[https://ai-powered-diet-planner.vercel.app](https://ai-powered-diet-planner.vercel.app)**
+👉 **[https://diet-planner-git-main-bharathis-projects-99537074.vercel.app](https://diet-planner-git-main-bharathis-projects-99537074.vercel.app)**
 
 ---
 
