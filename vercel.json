@@ -2,14 +2,37 @@
   "version": 2,
   "builds": [
     {
-      "src": "diet_planner/app.py",
+      "src": "diet-planner-frontend/package.json",
+      "use": "@vercel/static-build",
+      "config": { "distDir": "build" }
+    },
+    {
+      "src": "api/index.py",
       "use": "@vercel/python"
     }
   ],
   "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "diet_planner/app.py"
-    }
+    { "src": "/register", "dest": "api/index.py" },
+    { "src": "/login", "dest": "api/index.py" },
+    { "src": "/available_foods/(.*)", "dest": "api/index.py" },
+    { "src": "/generate_weekly_meal_plan", "dest": "api/index.py" },
+    { "src": "/save_meal_plan", "dest": "api/index.py" },
+    { "src": "/get_saved_meal_plan/(.*)", "dest": "api/index.py" },
+    { "src": "/chat", "dest": "api/index.py" },
+    { "src": "/mark_consumed_for_date", "dest": "api/index.py" },
+    { "src": "/clear_consumption_status/(.*)", "dest": "api/index.py" },
+    { "src": "/get_consumption_status/(.*)", "dest": "api/index.py" },
+    { "src": "/get_day_completion_status/(.*)", "dest": "api/index.py" },
+    { "src": "/get_weekly_dashboard/(.*)", "dest": "api/index.py" },
+    { "src": "/health_dashboard/(.*)", "dest": "api/index.py" },
+    { "src": "/setup_reminders", "dest": "api/index.py" },
+    { "src": "/check_reminders/(.*)", "dest": "api/index.py" },
+    { "src": "/trigger_all_reminders/(.*)", "dest": "api/index.py" },
+    { "src": "/subscribe_push", "dest": "api/index.py" },
+    { "src": "/test_push/(.*)", "dest": "api/index.py" },
+    { "src": "/setup_doctor_reminder", "dest": "api/index.py" },
+    { "src": "/mark_water_consumed", "dest": "api/index.py" },
+    { "src": "/get_water_progress/(.*)", "dest": "api/index.py" },
+    { "src": "/(.*)", "dest": "diet-planner-frontend/$1" }
   ]
 }
