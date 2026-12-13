@@ -1,104 +1,109 @@
-# Diet Planner
+# 🥗 AI-Powered Diet Planner
 
-A comprehensive diet planning application with React frontend and Flask backend.
+An intelligent, personalized diet planning web application built with React and Flask, featuring ML-based food recommendations, an AI chatbot, push notifications, and smart meal tracking.
 
-## Features
+## 🌐 Live Demo
 
-- **User Authentication**: Secure login and registration system
-- **Smart Food Selection**: Browse and select foods by meal type (breakfast, lunch, dinner)
-- **7-Day Diet Planning**: Generate personalized weekly meal plans
-- **Budget Management**: Plan meals within your specified budget
-- **Modern UI**: Beautiful dark theme with glassmorphism effects
-- **Responsive Design**: Works seamlessly on desktop and mobile devices
+👉 **[https://ai-powered-diet-planner.vercel.app](https://ai-powered-diet-planner.vercel.app)**
 
-## Tech Stack
+---
+
+## ✨ Features
+
+- **User Authentication** — Secure registration and login
+- **AI Chatbot** — Conversational diet assistant powered by NLP
+- **ML Recommendations** — Personalized food suggestions based on health conditions
+- **7-Day Meal Planning** — Auto-generate a full weekly diet plan
+- **Calorie & Budget Tracking** — Plan meals within calorie goals and budget
+- **Health Condition Support** — Tailored plans for diabetes, blood pressure, weight loss, and more
+- **Push Notifications** — Meal reminders via browser push notifications
+- **Veg / Non-Veg Filter** — Filter foods by dietary preference
+- **Responsive UI** — Works on desktop and mobile with a modern dark glassmorphism theme
+
+---
+
+## 🛠 Tech Stack
 
 ### Frontend
 - React.js
-- Modern CSS with glassmorphism effects
-- Responsive design
-- Toast notifications
+- Modern CSS (glassmorphism, dark theme)
+- Progressive Web App (PWA) with Service Worker
+- Push Notifications API
 
 ### Backend
-- Flask (Python)
+- Python / Flask
 - SQLite database
-- RESTful API design
-- CORS enabled for cross-origin requests
+- Scikit-learn (ML recommendations)
+- RESTful API with CORS
 
-## Project Structure
+### Deployment
+- Frontend + Backend: [Vercel](https://vercel.com)
+
+---
+
+## 📁 Project Structure
 
 ```
-diet_planner/
-├── diet-planner-frontend/     # React frontend
+├── diet-planner-frontend/      # React frontend
 │   ├── src/
-│   │   ├── App.js            # Main React component
-│   │   ├── App.css           # Main styles
-│   │   └── modern-colors.css # Color scheme
-│   └── package.json
-├── diet_planner/             # Flask backend
-│   ├── app.py               # Main Flask application
-│   └── diet_planner.db      # SQLite database
-└── README.md
+│   │   ├── App.js              # Main React component
+│   │   ├── App.css             # Styles
+│   │   └── modern-colors.css   # Color theme
+│   └── public/
+│       └── sw.js               # Service worker (push notifications)
+├── diet_planner/               # Flask backend
+│   ├── app.py                  # Main Flask application
+│   ├── chatbot_new.py          # AI chatbot logic
+│   └── *.csv / *.pkl           # Food datasets and ML model
+├── api/
+│   └── index.py                # Vercel serverless entry point
+├── vercel.json                 # Vercel deployment config
+└── requirements.txt            # Python dependencies
 ```
 
-## Installation & Setup
+---
 
-### Backend Setup
-1. Navigate to the backend directory:
-   ```bash
-   cd diet_planner
-   ```
+## 🚀 Local Setup
 
-2. Install Python dependencies:
-   ```bash
-   pip install flask flask-cors sqlite3
-   ```
+### Backend
+```bash
+cd diet_planner
+pip install -r requirements.txt
+python app.py
+# Runs on http://localhost:5000
+```
 
-3. Run the Flask server:
-   ```bash
-   python app.py
-   ```
-   The backend will run on `http://localhost:5000`
+### Frontend
+```bash
+cd diet-planner-frontend
+npm install
+npm start
+# Runs on http://localhost:3000
+```
 
-### Frontend Setup
-1. Navigate to the frontend directory:
-   ```bash
-   cd diet-planner-frontend
-   ```
+---
 
-2. Install Node.js dependencies:
-   ```bash
-   npm install
-   ```
+## 📡 API Endpoints
 
-3. Start the React development server:
-   ```bash
-   npm start
-   ```
-   The frontend will run on `http://localhost:3000`
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | `/register` | User registration |
+| POST | `/login` | User authentication |
+| GET | `/foods/<meal_type>` | Get foods by meal type |
+| POST | `/generate_plan` | Generate 7-day diet plan |
+| POST | `/chat` | AI chatbot interaction |
+| GET | `/recommendations` | ML-based food recommendations |
 
-## Usage
+---
 
-1. **Register/Login**: Create an account or login with existing credentials
-2. **Set Budget**: Enter your daily food budget
-3. **Select Foods**: Browse and select foods for breakfast, lunch, and dinner
-4. **Generate Plan**: Create your 7-day diet plan
-5. **View Plan**: Review your personalized weekly meal schedule
+## 👤 Contributors
 
-## API Endpoints
+| Name | Role |
+|------|------|
+| **Bharathi** | Full Stack Developer — Designed and built the entire application |
 
-- `POST /register` - User registration
-- `POST /login` - User authentication
-- `GET /foods/<meal_type>` - Get foods by meal type
-- `POST /generate_plan` - Generate 7-day diet plan
+---
 
-## Contributing
+## 📄 License
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
-
-## License
-
-This project is open source and available under the MIT License.
+This project is open source and available under the [MIT License](LICENSE).
