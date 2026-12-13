@@ -32,8 +32,8 @@ function App() {
     const [checkupFrequency, setCheckupFrequency] = useState('monthly');
     const [activeRemindersCount, setActiveRemindersCount] = useState(0);
 
-    // Set axios base URL
-    axios.defaults.baseURL = 'http://127.0.0.1:5000';
+    // Set axios base URL - use env variable or relative URL
+    axios.defaults.baseURL = process.env.REACT_APP_API_URL || 'http://127.0.0.1:5000';
 
     const getCurrentDayName = () => {
         const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
